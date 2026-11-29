@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "collected_at": "2026-11-29T16:55:58.938Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 334,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/334",
+      "merged_at": "2026-11-28T10:41:43Z",
+      "merge_sha": "f6519321ff0b37c53dc0656ab44f405cc8f4953c",
+      "title": "Tactical Ops: grounded melee actors and eight-frame attack pilot"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 336,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/336",
+      "merged_at": "2026-11-28T10:52:38Z",
+      "merge_sha": "1c3df5de2f082c310a545c87501afbe48c8344c4",
+      "title": "Tactical Signal Atlas V3 — visual integration and verified skill states"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 337,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/337",
+      "merged_at": "2026-11-28T11:43:51Z",
+      "merge_sha": "7b0fa9a09c9885a737a97383212ae12447f53a3a",
+      "title": "Tactical Honors — permanent profile frames V1"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
