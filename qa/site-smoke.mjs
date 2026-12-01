@@ -94,6 +94,42 @@ try {
     for(const [name,pass] of Object.entries(checks))if(!pass)issues.push({route,width:390,name,data});
     await page.close();
   }
+  // Build Log: archived entries, source disclosure and responsive readability.
+  const buildLog=JSON.parse(fs.readFileSync('data/build-log.json','utf8')).entries;
+  for (const width of [320,390,768,1440]) {
+    const page=await browser.newPage({viewport:{width,height:900}});
+    const pageErrors=[];
+    page.on('pageerror',e=>pageErrors.push(String(e)));
+    const response=await page.goto(new URL('build-log.html',base).toString(),{waitUntil:'domcontentloaded',timeout:30000});
+    const cards=page.locator('.build-entry');
+    if(buildLog.length)await cards.first().waitFor({timeout:8000});
+    const dates=await cards.locator('time').allTextContents();
+    const urls=await page.locator('.build-entry-links a').evaluateAll(links=>links.map(a=>a.href));
+    const disclosure=page.locator('.build-entry-more');
+    const expectedDisclosures=buildLog.filter(e=>e.sources.length>4).length;
+    let disclosureWorks=true;
+    if(await disclosure.count()){
+      const first=disclosure.first(),summary=first.locator('summary'),link=first.locator('a').first();
+      disclosureWorks=!(await link.isVisible());
+      await summary.focus();await page.keyboard.press('Enter');
+      disclosureWorks=disclosureWorks&&await link.isVisible();
+      await summary.click();
+      disclosureWorks=disclosureWorks&&!(await link.isVisible());
+      await summary.click();
+      disclosureWorks=disclosureWorks&&await link.isVisible();
+    }
+    const overflow=await page.evaluate(()=>Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)-document.documentElement.clientWidth);
+    const checks={httpOk:response.status()===200,
+      allEntries:await cards.count()===buildLog.length,
+      datesMatch:JSON.stringify(dates)===JSON.stringify(buildLog.map(e=>e.date)),
+      allSourceLinks:JSON.stringify(urls)===JSON.stringify(buildLog.flatMap(e=>e.sources.map(s=>s.url))),
+      completeDisclosures:await disclosure.count()===expectedDisclosures,
+      disclosureWorks,noHorizontalOverflow:overflow<=2,noPageErrors:pageErrors.length===0};
+    records.push({route:'build-log.html',width,checks,data:{overflow,entries:await cards.count(),sources:urls.length},pageErrors});
+    for(const [name,pass] of Object.entries(checks))if(!pass)issues.push({route:'build-log.html',width,name});
+    await page.screenshot({path:'qa-artifacts/build-log-'+width+'.png',animations:'disabled'});
+    await page.close();
+  }
 } finally { await browser.close(); }
 fs.writeFileSync('qa-artifacts/results.json',JSON.stringify({base,records,issues},null,2));
 console.log(JSON.stringify({widths,results:records.map(x=>({route:x.route??'index.html',width:x.width,checks:x.checks,imagesBroken:x.data?.imagesBroken??x.data?.brokenImages,overflow:x.data?.horizontalOverflow??x.data?.overflow,consoleErrors:x.consoleErrors})),failures:issues.map(x=>({route:x.route??'index.html',width:x.width,name:x.name,detail:{imagesBroken:x.detail?.data?.imagesBroken,overflow:x.detail?.data?.horizontalOverflow}}))},null,2));
