@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T15:10:28Z",
+  "updated_at": "2026-12-01T15:19:43.675Z",
   "entries": [
     {
       "id": "merged-2026-12-01",
@@ -22,6 +22,1159 @@
         {
           "label": "Prestige skins — PR #345",
           "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/345"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-30",
+      "date": "2026-11-30",
+      "status": "implemented",
+      "title": "A shared Rewards Guide and campaign authority",
+      "summary": "The shared Reward Catalog and searchable Rewards Guide were integrated, then moved into the Living Network Hub. A read-only catalog audit identified broader sources and remaining coverage gaps. Five canonical campaign missions gained server-confirmed command and terminal-receipt paths, preserving Signal Atlas first-clear progression. The founder reported backend installation and merged clients. The site also added its FindMini listing badge. Real player-account reward acquisition and campaign replay still needed acceptance.",
+      "tags": [
+        "Reward Loop",
+        "Campaign",
+        "Website",
+        "Hub"
+      ],
+      "sources": [
+        {
+          "label": "#342 — P2-C Campaign Authority — canonical campaign transport",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/342"
+        },
+        {
+          "label": "#343 — P3-B.1 — Reward Guide: Hub navigation & UX polish",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/343"
+        },
+        {
+          "label": "#340 — P3-A: Reward Catalog v1 contract consumer",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/340"
+        },
+        {
+          "label": "#341 — P3-B: Reward Guide in Field Record",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/341"
+        },
+        {
+          "label": "Site #49 — Add FindMini.app catalog badge",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/49"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-29",
+      "date": "2026-11-29",
+      "status": "implemented",
+      "title": "Signal Atlas V3 specialization reaches technical deployment",
+      "summary": "The branching specialization network for Alpha, CNC and Shadow gained server-owned talents, prerequisites, costs and existing respec rules, retaining three active actions per hero. The release record reports 86 legal combat traces and owner-confirmed installation; frontend deployment and published bundle parity were documented. The follow-up improved zoom, navigation and mobile skill inspection. Separately, the founder reported installing the integrated Reward Loop candidate for First Upgrade Supply and weekly Last Howl rewards, after isolated settlement tests. Real player-account acquisition, progression and combat acceptance remained open.",
+      "tags": [
+        "Signal Atlas",
+        "Reward Loop",
+        "Progression",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#338 — Signal Atlas V3: certified specialization release candidate",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/338"
+        },
+        {
+          "label": "#339 — Signal Atlas V3 — visual & interaction polish",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/339"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-28",
+      "date": "2026-11-28",
+      "status": "implemented",
+      "title": "Signal Atlas V3 presentation and permanent Honors frames",
+      "summary": "The Atlas V3 visual pass connected 26 of 39 runtime graphics to existing skill states, reserving the remaining art for later mechanics. Two Tactical Honors frames were connected to server-owned profile presentation. Alpha and Skirmisher gained an eight-frame horizontal attack pilot with grounded geometry. These were merged implementations; physical-device and entitlement acceptance remained open.",
+      "tags": [
+        "Signal Atlas",
+        "Honors",
+        "Combat Motion"
+      ],
+      "sources": [
+        {
+          "label": "#336 — Tactical Signal Atlas V3 — visual integration and verified ski…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/336"
+        },
+        {
+          "label": "#337 — Tactical Honors — permanent profile frames V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/337"
+        },
+        {
+          "label": "#334 — Tactical Ops: grounded melee actors and eight-frame attack pil…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/334"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-27",
+      "date": "2026-11-27",
+      "status": "implemented",
+      "title": "Tactical Ops V2 reaches public rollout",
+      "summary": "War Table V2 and Meaningful Power V1 were reconciled into one release, joining the expanded command interface, accepted-run combat projections and existing progression rules. The public rollout and installation were reported as passing by the founder. The certified legal-command scenarios support release engineering; wider player-account, mode and device acceptance remained separate.",
+      "tags": [
+        "Tactical Ops",
+        "War Table",
+        "Combat Power"
+      ],
+      "sources": [
+        {
+          "label": "#335 — Tactical Ops V2 × Meaningful Power V1: production reconciliati…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/335"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-26",
+      "date": "2026-11-26",
+      "status": "implemented",
+      "title": "Game-first discovery beyond Telegram",
+      "summary": "The official site clarified Alpha Husky as a free tactical RPG, added direct browser play and strengthened descriptive metadata and structured data. Build Log was added to the sitemap, and IndexNow gained a controlled, deployment-gated submission workflow. Source changes were merged; search indexing and production submission were not guaranteed.",
+      "tags": [
+        "Website",
+        "Discovery",
+        "SEO"
+      ],
+      "sources": [
+        {
+          "label": "Site #44 — SEO & AI Discoverability P0 — game-first discovery",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/44"
+        },
+        {
+          "label": "Site #45 — IndexNow P1 — production-gated search distribution",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/45"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-25",
+      "date": "2026-11-25",
+      "status": "implemented",
+      "title": "A consistent navigation identity",
+      "summary": "Five original full-color navigation glyphs replaced the simpler icons for Map, Missions, Tactical, Quests and Hub while preserving existing routes. In parallel, War Table V2 artwork and the shared power-integration candidate were being reconciled and tested; the release was still gated at this point.",
+      "tags": [
+        "Navigation",
+        "Visual Design",
+        "War Table"
+      ],
+      "sources": [
+        {
+          "label": "#333 — Premium Navigation Icons V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/333"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-24",
+      "date": "2026-11-24",
+      "status": "implemented",
+      "title": "Making real operation consequences visible",
+      "summary": "After Action gained readable, receipt-backed cards for regional pressure and other recorded consequences. Follow-up fixes restored existing currency artwork and mobile frame geometry. The founder also reported installation of the Unified Combat Snapshot and a limited Commander staging test; that was not a public rollout or complete mode certification.",
+      "tags": [
+        "Tactical Ops",
+        "Combat Power",
+        "Visual Design"
+      ],
+      "sources": [
+        {
+          "label": "#330 — P3 — Operation Consequence Cards",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/330"
+        },
+        {
+          "label": "#331 — P3.1 — Premium Result Visual Consistency",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/331"
+        },
+        {
+          "label": "#332 — Fix Operation Consequence Frame — P3.2",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/332"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-23",
+      "date": "2026-11-23",
+      "status": "implemented",
+      "title": "Authoritative Survival and clearer rewards",
+      "summary": "Survival settlement moved onto the server-owned lifecycle with revisioned pressure and recovery after lost responses. Results consolidated Honors and confirmed reward feedback, while the battlefield gained clearer threat projections. The founder's production screens showed saved Survival and Intercept victories, each with +8 EXP and +16 Bones; Intercept also showed two badge unlocks and pressure falling from 3 to 2. Survival defeat, replay and broader account acceptance remained open.",
+      "tags": [
+        "Tactical Ops",
+        "Rewards",
+        "Reliability"
+      ],
+      "sources": [
+        {
+          "label": "#327 — server-authoritative Survival settlement P0 and pressure V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/327"
+        },
+        {
+          "label": "#328 — Premium Game Feel P1 — confirmed victory and reward feedback",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/328"
+        },
+        {
+          "label": "#329 — Threat & Battlefield Clarity P2 — accepted danger readability",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/329"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-21",
+      "date": "2026-11-21",
+      "status": "implemented",
+      "title": "Tactical loot, Honors and more reliable combat",
+      "summary": "The client gained server-receipt-driven loot and Honors presentation, eight badge designs and two frame assets. Targeting, action rejection feedback and command reliability improved, and Relay Intercept gained recovery for a lost settlement response. The founder reported server installation, while full victory/defeat, replay and persistent collection acceptance remained open.",
+      "tags": [
+        "Tactical Ops",
+        "Honors",
+        "Reliability"
+      ],
+      "sources": [
+        {
+          "label": "#324 — Loot & Honors V1 frontend foundation and 10 vector collectibles",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/324"
+        },
+        {
+          "label": "#325 — Combat UX Reliability V1 — targeting, feedback and command tel…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/325"
+        },
+        {
+          "label": "#326 — recover Relay Intercept settlement after lost response (P0)",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/326"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-20",
+      "date": "2026-11-20",
+      "status": "implemented",
+      "title": "Confirmed rewards are easier to act on",
+      "summary": "Operation 01 Results began distinguishing saved victory and the real next operation from local outcome. Forge upgrade guidance moved next to confirmed payout; missing materials linked to Inventory. Inventory upgrade requests gained a stable operation identity, and Last Howl Results gained weekly reward receipts and targets. Display and receipt tests passed in the candidate; actual weekly acquisition still needed live validation.",
+      "tags": [
+        "Reward Loop",
+        "Last Howl",
+        "Forge"
+      ],
+      "sources": [
+        {
+          "label": "#321 — make confirmed rewards lead into Forge",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/321"
+        },
+        {
+          "label": "#322 — send an operation ID with upgrade requests",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/322"
+        },
+        {
+          "label": "#323 — show confirmed weekly rewards and next target",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/323"
+        },
+        {
+          "label": "#320 — Tactical Ops: cinematic Operation 01 results with server-confi…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/320"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-19",
+      "date": "2026-11-19",
+      "status": "implemented",
+      "title": "Counterstrike storytelling and Carrier Jam",
+      "summary": "The False Relay gained a short skippable transmission, a compact briefing and a clearer deployment path. Carrier Jam added a Relay Recovery practice variant that rewards positioning or defeating the jammer, without new currency grants. The merged client and candidate tests established these paths; replay and authenticated device acceptance remained to check.",
+      "tags": [
+        "Campaign",
+        "Tactical Ops",
+        "Combat"
+      ],
+      "sources": [
+        {
+          "label": "#315 — Tactical Story Lite V1 — False Relay briefing, HOUND cue & aft…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/315"
+        },
+        {
+          "label": "#317 — Counterstrike Briefing V2: cinematic to action, compact on Tel…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/317"
+        },
+        {
+          "label": "#318 — G3-01 · Carrier Jam for Relay Recovery",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/318"
+        },
+        {
+          "label": "#316 — Counterstrike: enable Story Lite and unclip False Relay on Tel…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/316"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-18",
+      "date": "2026-11-18",
+      "status": "implemented",
+      "title": "Blood Scent, Pack Link and the False Relay",
+      "summary": "The Command Deck gained a stronger hierarchy. Blood Scent and Pack Link introduced candidate tactical choices based on legal bleeding follow-ups and adjacent allies. Counterstrike introduced the False Relay hold contract. The frontend changes were merged, while the corresponding authority release was still gated by staging and live testing.",
+      "tags": [
+        "Tactical Ops",
+        "Signal Atlas",
+        "Campaign"
+      ],
+      "sources": [
+        {
+          "label": "#312 — Signal Atlas P1-01 · Blood Scent (private backend candidate re…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/312"
+        },
+        {
+          "label": "#313 — Signal Atlas · PACK LINK positional HOWL guard — backend candi…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/313"
+        },
+        {
+          "label": "#314 — S9C Counterstrike — The False Relay (private authority candida…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/314"
+        },
+        {
+          "label": "#311 — COMMAND DECK V2 — premium operation and progression hierarchy",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/311"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-17",
+      "date": "2026-11-17",
+      "status": "implemented",
+      "title": "An immersive Atlas with fewer mobile blockers",
+      "summary": "The Alpha-first Signal Atlas gained live skill lanes, a full-screen experience and confirmed upgrade feedback. Telegram header overlap, a hidden review dialog and clipped Last Howl exit and abandon controls were corrected after device reports. These fixes focused on usable progression and run recovery, with follow-up device QA still required.",
+      "tags": [
+        "Signal Atlas",
+        "Last Howl",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#306 — Alpha-first Signal Atlas Skill Tree V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/306"
+        },
+        {
+          "label": "#307 — Signal Atlas V1.1 — immersive screen and confirmed upgrade act…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/307"
+        },
+        {
+          "label": "#309 — Fix Last Howl exit/abandon controls hidden on mobile",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/309"
+        },
+        {
+          "label": "#310 — Fix Signal Atlas Review Upgrade modal hidden behind fullscreen…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/310"
+        },
+        {
+          "label": "#308 — Fix Signal Atlas header overlap in Telegram WebApp",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/308"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-16",
+      "date": "2026-11-16",
+      "status": "implemented",
+      "title": "Mastery becomes a tactical choice",
+      "summary": "Signal Atlas began explaining saved build effects and the next upgrade. CNC's Pursuer gained a Heavy-versus-Wide Lunge choice, with a server-confirmed selection and an area-damage variant. The premium Atlas overview and doctrine stage were refined through mobile feedback. New combat effects remained dependent on the matching authority release.",
+      "tags": [
+        "Signal Atlas",
+        "Mastery",
+        "Combat Power"
+      ],
+      "sources": [
+        {
+          "label": "#302 — Tactical Ops M2: add Wide Lunge for Pursuer CNC",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/302"
+        },
+        {
+          "label": "#301 — Tactical Ops M1 — Show saved build effects and the next Atlas…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/301"
+        },
+        {
+          "label": "#303 — Signal Atlas Premium V1 — Tactical Blueprint × Forged Doctrine",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/303"
+        },
+        {
+          "label": "#305 — Signal Atlas: concept 02 core blueprint + concept 03 doctrine…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/305"
+        },
+        {
+          "label": "#304 — Signal Atlas: show premium skill tree on first opening",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/304"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-15",
+      "date": "2026-11-15",
+      "status": "implemented",
+      "title": "LAST HOWL and a new combat-motion foundation",
+      "summary": "LAST HOWL V1 added endless survival with escalating waves, elite encounters, personal best and resume/retry; V1.1 refined the reinforcement clock and enemy cap. Movement, enemy attacks and skill effects gained a grounded visual language, and defeated tiles were made tappable again. The candidate was tested in isolation; full phone play and reward acceptance were still pending.",
+      "tags": [
+        "Last Howl",
+        "Combat UX",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#294 — Tactical Ops — LAST HOWL V1 endless survival",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/294"
+        },
+        {
+          "label": "#295 — Last Howl V1.1 reinforcement pressure",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/295"
+        },
+        {
+          "label": "#298 — Tactical Ops — Enemy Combat Motion V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/298"
+        },
+        {
+          "label": "#300 — Tactical Ops — Land Skill & Mastery Motion V1 on main (#299 fo…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/300"
+        },
+        {
+          "label": "#293 — Fix Tactical Ops movement onto defeated enemy tiles",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/293"
+        },
+        {
+          "label": "#296 — Tactical Ops — Combat Motion Foundation V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/296"
+        },
+        {
+          "label": "#297 — Tactical Ops — Enemy Combat Identity Art Kit V1 (assets only)",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/297"
+        },
+        {
+          "label": "#299 — Tactical Ops — Skill & Mastery Motion V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/299"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-14",
+      "date": "2026-11-14",
+      "status": "implemented",
+      "title": "One-tap Tactical Ops and versioned Veteran challenges",
+      "summary": "The home navbar gained a dedicated Tactical Ops entry with original icons. Client validation became compatible with the revised Alpha combat-stat ranges, and new Veteran Relay Pressure encounter revisions preserved historical accepted runs. These merges prepared compatible progression and challenge paths; they did not independently certify live balance.",
+      "tags": [
+        "Navigation",
+        "Tactical Ops",
+        "Combat Power"
+      ],
+      "sources": [
+        {
+          "label": "#289 — Navbar V3 Lite — Tactical Ops direct entry + original SVG icons",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/289"
+        },
+        {
+          "label": "#292 — Add revisioned Veteran Relay Pressure encounters",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/292"
+        },
+        {
+          "label": "#291 — Allow Tactical Ops Alpha progression V1 ranges",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/291"
+        },
+        {
+          "label": "#290 — Allow Tactical Ops Alpha soft-cap stat ranges",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/290"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-13",
+      "date": "2026-11-13",
+      "status": "implemented",
+      "title": "Connecting victory, Forge and the next field test",
+      "summary": "The Foundation client gained real frozen player stats and a visible accepted combat-power profile. Results and Forge were connected to an upgrade goal, a receipt-bound First Upgrade Supply and a confirmed star-up reveal leading back to Tactical Ops. Field Legacy presentation and Hub alignment improved too. The checkpoint recorded a fresh-account reward display; a complete live upgrade-and-combat comparison remained open.",
+      "tags": [
+        "Reward Loop",
+        "Forge",
+        "Combat Power",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#285 — Tactical Ops P0 — First Upgrade Supply to confirmed Forge upgr…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/285"
+        },
+        {
+          "label": "#286 — Tactical Power V1 — confirmed combat stats in Squad & Battle",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/286"
+        },
+        {
+          "label": "#287 — Forge Upgrade Impact V1 — verified star-up reveal & Field Test",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/287"
+        },
+        {
+          "label": "#278 — Reward Loop P2: turn confirmed Field Ops payout into an action…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/278"
+        },
+        {
+          "label": "#271 — Tactical Foundation Character Bridge V1 — apply frozen V3 at s…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/271"
+        },
+        {
+          "label": "#277 — Forge → Field Test V1: confirm real upgrade gains and return t…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/277"
+        },
+        {
+          "label": "#283 — Tactical Field Legacy Reward Reveal V1 — receipt-confirmed Vic…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/283"
+        },
+        {
+          "label": "#284 — Tactical Ops P0 — deliver merged Real Player Stats runtime to…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/284"
+        },
+        {
+          "label": "#288 — Hub V2 — centre network core inside rotating ring",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/288"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-12",
+      "date": "2026-11-12",
+      "status": "implemented",
+      "title": "The War Table gains its own world and player identity",
+      "summary": "Existing mission environments and emblems were integrated into Tactical Ops. The equipped character skin and frame followed the player through squad preparation and Results, and the Forge recommendation gained canonical item artwork. These changes strengthened the visual connection between the RPG and Tactical Ops without changing entitlement or costs.",
+      "tags": [
+        "War Table",
+        "Visual Design",
+        "Forge"
+      ],
+      "sources": [
+        {
+          "label": "#281 — War Table Visual Identity V2 — AAA Operation Environments & Mi…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/281"
+        },
+        {
+          "label": "#280 — Tactical Player Identity V2 — Equipped Skins & Frames Across T…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/280"
+        },
+        {
+          "label": "#282 — Tactical Results — Forge Item Preview V1 (Cloudinary art, rari…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/282"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-11",
+      "date": "2026-11-11",
+      "status": "implemented",
+      "title": "A victory that leads to meaningful equipment progress",
+      "summary": "Victory Experience V2 introduced a short mobile celebration using the approved art kit, without inventing rewards. Gear Impact V3.1 connected the existing equipment progression to bounded tactical combat consequences in the coordinated client/server release. The distinct effects and live gear-to-battle path still required acceptance.",
+      "tags": [
+        "Reward Loop",
+        "Combat Power",
+        "Visual Design"
+      ],
+      "sources": [
+        {
+          "label": "#279 — Tactical Gear Impact V3.1 — capped combat consequence, legacy…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/279"
+        },
+        {
+          "label": "#275 — Tactical Ops — Victory Experience V2 · Premium Mobile Results",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/275"
+        },
+        {
+          "label": "#276 — Tactical Ops — Victory Art Kit V1 · cinematic presentation lay…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/276"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-10",
+      "date": "2026-11-10",
+      "status": "implemented",
+      "title": "Relay Recovery moves toward server-owned rewards",
+      "summary": "Relay Recovery gained server-confirmed command transport and settlement, with loss-of-response recovery. Field Op Results began exposing confirmed EXP and Bones, current Forge costs and a useful next upgrade. The founder reported a server update; the full real-account reward and upgrade loop was still awaiting proof.",
+      "tags": [
+        "Reward Loop",
+        "Tactical Ops",
+        "Forge"
+      ],
+      "sources": [
+        {
+          "label": "#274 — Play Field Ops Relay Recovery with server-confirmed commands",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/274"
+        },
+        {
+          "label": "#273 — Tactical Ops Reward Experience V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/273"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-09",
+      "date": "2026-11-09",
+      "status": "implemented",
+      "title": "Public browser entry and a more useful next decision",
+      "summary": "The canonical browser URL gained direct entry choices, while the Hub and Tactical Results recommended eligible existing activities. Rustfang onboarding was connected to the first eligible Foundation battle. Six Signal Trials scenarios were merged for combat review, not certified live rewards. A reward and character audit identified the next integrity work.",
+      "tags": [
+        "Browser",
+        "Tactical Ops",
+        "Onboarding"
+      ],
+      "sources": [
+        {
+          "label": "#269 — Browser Public Entry V1 — open app.alphahusky.win without test…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/269"
+        },
+        {
+          "label": "#267 — Signal Trials V1 · Relay Pressure combat review",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/267"
+        },
+        {
+          "label": "#272 — First Playable Bridge V1 — Rustfang → server-gated Tactical Fo…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/272"
+        },
+        {
+          "label": "#268 — Tactical Ops Next Decision V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/268"
+        },
+        {
+          "label": "#270 — Hub Next Move V2 — eligibility-driven activity rotation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/270"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-08",
+      "date": "2026-11-08",
+      "status": "implemented",
+      "title": "Survival pressure and a persistent service record",
+      "summary": "Squad Survival and Rearguard encounter changes increased tactical pressure using existing roles and reinforcement rules. The Commander Service Record gained lifetime activity and progression views. Browser access added Telegram Sync Code support and preserved Awakening and Oath before faction binding; production account-continuity and device tests remained necessary.",
+      "tags": [
+        "Tactical Ops",
+        "Browser",
+        "Progression"
+      ],
+      "sources": [
+        {
+          "label": "#263 — Tactical Ops · SURVIVE Combat Tension V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/263"
+        },
+        {
+          "label": "#264 — Tactical Ops · Commander Service Record V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/264"
+        },
+        {
+          "label": "#265 — Browser Existing Player V1 — Telegram Sync Code without accoun…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/265"
+        },
+        {
+          "label": "#266 — Browser FTUE — preserve Awakening and Oath before faction bind",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/266"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-07",
+      "date": "2026-11-07",
+      "status": "implemented",
+      "title": "Field Contracts connect rewards to a playable skill",
+      "summary": "Three Field Contracts introduced a route to Reach Rend and the Field Tested honor. Confirmed Results, Alpha's A2 loadout and the next eligible mission were connected, with safeguards for legacy runs. A safe browser exit and read-only release probe were merged. The reward-to-equip-to-play path still required authenticated, end-to-end acceptance.",
+      "tags": [
+        "Tactical Ops",
+        "Rewards",
+        "Browser"
+      ],
+      "sources": [
+        {
+          "label": "#258 — Tactical Ops Field Contracts V1 · Reach Rend",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/258"
+        },
+        {
+          "label": "#262 — Tactical Ops · premium Reward → Equip → Play",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/262"
+        },
+        {
+          "label": "#259 — Keep Field Contracts and Reach Rend truthful on legacy Field O…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/259"
+        },
+        {
+          "label": "#253 — Browser Guest Release Gate — safe read-only API probe & Reddit…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/253"
+        },
+        {
+          "label": "#260 — visible safe exit from Tactical Ops",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/260"
+        },
+        {
+          "label": "#261 — Tactical Ops · take Reach Rend from Victory to ALPHA’s A2",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/261"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-06",
+      "date": "2026-11-06",
+      "status": "implemented",
+      "title": "Squad preparation and visible battle consequences",
+      "summary": "The mobile combat and mission-preparation experience gained clearer actors, a stable action dock, a squad-first loadout and compact objectives. Courier Trace presentation was tied to matching receipts. Browser faction binding was corrected, and Signal Rank Plate became a preview-only cosmetic with layered animation. The checkpoint reports selected Chrome and campaign observations, not full device acceptance.",
+      "tags": [
+        "Tactical Ops",
+        "Loadout",
+        "Browser",
+        "Cosmetics"
+      ],
+      "sources": [
+        {
+          "label": "#257 — Tactical Ops Loadout V1 — squad-first Mission Brief",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/257"
+        },
+        {
+          "label": "#256 — Tactical Ops — V1 Final Player Experience Pass",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/256"
+        },
+        {
+          "label": "#254 — Tactical Ops G2 — close the Courier Trace consequence",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/254"
+        },
+        {
+          "label": "#252 — Faction Bind uses canonical SecureSession API",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/252"
+        },
+        {
+          "label": "#247 — Signal Rank Plate V1 — visual-only frame wiring",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/247"
+        },
+        {
+          "label": "#248 — Tactical Ops — Battlefield Actor Readability & Facing V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/248"
+        },
+        {
+          "label": "#249 — show Signal Rank Plate in Frames as preview-only",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/249"
+        },
+        {
+          "label": "#250 — Signal Rank Plate animated Frame Gallery preview",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/250"
+        },
+        {
+          "label": "#251 — Tactical Ops — Premium Combat Experience",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/251"
+        },
+        {
+          "label": "#255 — Fix Signal Rank Plate preview animation on desktop",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/255"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-05",
+      "date": "2026-11-05",
+      "status": "implemented",
+      "title": "An overhead battlefield and directional HOUNDs",
+      "summary": "The shared battlefield projection became more overhead for legacy and VNext grids. Five original HOUND archetypes gained four-direction artwork, with aligned silhouettes and foot anchors. Browser Guest integration also improved session continuity and onboarding. The combat changes were visual; real-account browser acceptance remained separate.",
+      "tags": [
+        "Tactical Ops",
+        "Combat UX",
+        "Browser"
+      ],
+      "sources": [
+        {
+          "label": "#243 — Tactical Ops — Overhead Perspective V1 (shared Legacy/VNext pr…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/243"
+        },
+        {
+          "label": "#244 — Tactical Ops — HOUND Directional V1: five playable archetype s…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/244"
+        },
+        {
+          "label": "#246 — Tactical Ops — Battlefield Visual Alignment V1 (render-only)",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/246"
+        },
+        {
+          "label": "#242 — Browser Guest V1 — session, FTUE & canonical Equipped integrat…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/242"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-04",
+      "date": "2026-11-04",
+      "status": "implemented",
+      "title": "Opening the browser path and preserving the build record",
+      "summary": "Browser Guest entry reached the repository as an isolated, opt-in path, and the founder reported the first real Chrome guest session. Tactical run-contract validation and receipt-first results also improved. On the website, The Long Howl added a source-backed history and audited activity archive. Full browser release acceptance and device regression tests were still open.",
+      "tags": [
+        "Browser",
+        "Tactical Ops",
+        "Website"
+      ],
+      "sources": [
+        {
+          "label": "#241 — Tactical Ops RC Gate 01 — validate accepted-run contract versi…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/241"
+        },
+        {
+          "label": "#237 — Browser Guest Entry V1 — opt-in, APK-safe isolation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/237"
+        },
+        {
+          "label": "Site #21 — The Long Howl V2 — audit full 2025–2026 Git activity and r…",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/21"
+        },
+        {
+          "label": "#239 — Tactical Player Voice V1 — game-first copy, graded victories a…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/239"
+        },
+        {
+          "label": "Site #19 — The Long Howl — source-backed Proof of Building V1",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/19"
+        },
+        {
+          "label": "Site #20 — The Long Howl — restore full GitHub consistency context",
+          "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/20"
+        },
+        {
+          "label": "#238 — Tactical After Action Impact V1 — receipt-first victory and ne…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/238"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-03",
+      "date": "2026-11-03",
+      "status": "implemented",
+      "title": "Recorded outcomes start shaping the next battle",
+      "summary": "G2 Courier Trace, G3 progression opportunities and G4 Signal Pressure linked recorded outcomes to later tactical decisions and reinforcement timing. The founder reported the server update and a Samsung result showing +8 EXP, +16 Bones and pressure falling from 3 to 2. Those observed results support the specific tested path, not every mission or device.",
+      "tags": [
+        "Tactical Ops",
+        "Progression",
+        "Rewards"
+      ],
+      "sources": [
+        {
+          "label": "#234 — Tactical G3 — progression opportunity and receipt-confirmed re…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/234"
+        },
+        {
+          "label": "#235 — Tactical G2 — Courier Trace carryover reconciled with G3",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/235"
+        },
+        {
+          "label": "#236 — Tactical G4 — Living Battlefield Loop · regional pressure to r…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/236"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-02",
+      "date": "2026-11-02",
+      "status": "implemented",
+      "title": "Commander career progress becomes legible",
+      "summary": "Commander progress gained a segmented Veteran career meter, clearer rank identity and one actionable next mission. The Growth and Battlefield integration gate was reconciled with the current client, while Hub activity discovery improved. A Samsung playtest showed Relay Hold progress and points recorded; restart persistence and remaining device cases were not yet confirmed.",
+      "tags": [
+        "Tactical Ops",
+        "Progression",
+        "Hub"
+      ],
+      "sources": [
+        {
+          "label": "#233 — Tactical Ops — Commander Progress V2 · rank identity and next-…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/233"
+        },
+        {
+          "label": "#232 — Tactical Ops — Progression Identity V1 · receipt-truthful Vete…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/232"
+        },
+        {
+          "label": "#228 — Tactical Ops — G1 Growth × P5 Battlefield combined gameplay ac…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/228"
+        },
+        {
+          "label": "#231 — Tactical Ops — Results × War Table mobile UX clarity polish",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/231"
+        },
+        {
+          "label": "#229 — Hub Activity Discovery + Phantom Node Donate Visibility (mobil…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/229"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-11-01",
+      "date": "2026-11-01",
+      "status": "implemented",
+      "title": "War Table and After Action get a unified presentation",
+      "summary": "The premium Command Deck and Missions view connected a cinematic briefing to a receipt-confirmed After Action result. The next-mission recommendation was corrected after real Telegram feedback, so a completed Relay Lockdown would no longer displace eligible operations. Merged frontend and preview deployment were recorded; physical-device acceptance still mattered.",
+      "tags": [
+        "War Table",
+        "Tactical Ops",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#226 — Tactical Ops PHASE 05 — Premium War Table Command Deck + Missi…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/226"
+        },
+        {
+          "label": "#223 — Tactical Ops Premium UX — consolidated Brief, Results & Cinema…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/223"
+        },
+        {
+          "label": "#227 — Tactical Ops — restore meaningful next mission after completed…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/227"
+        },
+        {
+          "label": "#225 — Tactical Ops: compact special Results and reliable Vercel Prev…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/225"
+        },
+        {
+          "label": "#221 — veteran reward truth, lean Recovery brief & pet overlay",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/221"
+        },
+        {
+          "label": "#222 — Field Op Results: premium receipt-truthful mobile summary",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/222"
+        },
+        {
+          "label": "#224 — Tactical Ops: cinematic, receipt-confirmed Field Op aftermath",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/224"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-31",
+      "date": "2026-10-31",
+      "status": "implemented",
+      "title": "More tactical choices and persistent accomplishments",
+      "summary": "Relay Lockdown gained Anchor and Crosslink plans; Veteran Commander and Pack Mastery changes created deeper goals. Relay Intercept gained a screened courier and tracking counterplay. Relay Sentinel art was wired to the existing Badge Wall, while mission briefs and command records became calmer and clearer. Backend compatibility and full gameplay acceptance remained separate gates.",
+      "tags": [
+        "Tactical Ops",
+        "Mastery",
+        "Honors"
+      ],
+      "sources": [
+        {
+          "label": "#217 — DEPTH 02: choose Anchor or Crosslink before Relay Lockdown",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/217"
+        },
+        {
+          "label": "#219 — Progression Depth V2: Veteran Commander and Pack Mastery",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/219"
+        },
+        {
+          "label": "#220 — Tactical Intercept: screened escape and tracking counterplay",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/220"
+        },
+        {
+          "label": "#218 — Relay Sentinel: catalog-driven Badge Wall art and existing own…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/218"
+        },
+        {
+          "label": "#216 — Tactical Ops AAA clarity: concise Brief, permanent COMMAND rec…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/216"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-30",
+      "date": "2026-10-30",
+      "status": "implemented",
+      "title": "Veteran progression gains a reason to return",
+      "summary": "War Table began recommending one meaningful next mission. Relay Mastery introduced a persistent accomplishment and an optional Relay Lockdown path for eligible veterans. Briefs, results and targeting visuals were improved using real Android feedback; the founder reported an initial Relay Lockdown clear, not full release acceptance.",
+      "tags": [
+        "Tactical Ops",
+        "Progression",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#213 — Relay Mastery unlocks optional Relay Lockdown — DEPTH 01",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/213"
+        },
+        {
+          "label": "#212 — one next mission and meaningful return for V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/212"
+        },
+        {
+          "label": "#214 — AAA real-device brief and results clarity — DEPTH 01.1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/214"
+        },
+        {
+          "label": "#215 — premium mobile target optics instead of white target boxes",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/215"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-29",
+      "date": "2026-10-29",
+      "status": "implemented",
+      "title": "Signal Atlas becomes the official Skillbook",
+      "summary": "Signal Atlas replaced the old Skillbook purchase interface in the War Table. Mobile RECOVER and INTERCEPT objectives were made readable, and upgrades or resets now respect the active-run lock. Engineering checks passed according to the checkpoint; the post-merge Telegram runtime and full manual acceptance remained to be verified.",
+      "tags": [
+        "Signal Atlas",
+        "Tactical Ops",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#210 — make Signal Atlas the official Skillbook",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/210"
+        },
+        {
+          "label": "#211 — close V1 Atlas run-lock and duplicate-error blockers",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/211"
+        },
+        {
+          "label": "#209 — readable mobile objectives and RECOVER command",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/209"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-28",
+      "date": "2026-10-28",
+      "status": "implemented",
+      "title": "Threats and accepted runs become clearer",
+      "summary": "Threat telegraphs received restrained floor markers and source-to-target tethers. The client began rejecting mismatched mission acceptance before opening the battlefield, and the Skillbook surfaced real purchase errors instead of misleading generic messages. These changes improved clarity and safety without changing rewards.",
+      "tags": [
+        "Tactical Ops",
+        "Signal Atlas",
+        "Reliability"
+      ],
+      "sources": [
+        {
+          "label": "#206 — premium threat projections and source-to-target tethers",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/206"
+        },
+        {
+          "label": "#208 — reject mismatched accepted mission before VNext battlefield bo…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/208"
+        },
+        {
+          "label": "#207 — surface real Skillbook purchase HTTP errors",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/207"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-27",
+      "date": "2026-10-27",
+      "status": "implemented",
+      "title": "Versioned tactical builds meet the new battlefield",
+      "summary": "The combined G1 Growth and Battlefield P5 frontend release brought the versioned build and battlefield presentation together, protecting historical accepted runs. Four-direction Alpha testing and clearer Foundation objectives improved the first battle. The merged client was a release milestone, with production compatibility and physical-device coverage still to check.",
+      "tags": [
+        "Tactical Ops",
+        "Progression",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#203 — Release Tactical G1 + Battlefield P5 to the Telegram WebApp",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/203"
+        },
+        {
+          "label": "#204 — Test four-direction Alpha on the battlefield",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/204"
+        },
+        {
+          "label": "#205 — player-first objectives and foundation combat guidance",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/205"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-26",
+      "date": "2026-10-26",
+      "status": "implemented",
+      "title": "Signal Atlas takes visual shape",
+      "summary": "The existing Signal Atlas gained its complete P3 visual treatment: a relay core, framed live sectors, skill nodes and dedicated sector detail. The change integrated authored artwork over the existing progression contract; it did not introduce new skill ownership or combat rules.",
+      "tags": [
+        "Signal Atlas",
+        "Visual Design"
+      ],
+      "sources": [
+        {
+          "label": "#200 — complete Signal Atlas P3 premium visual integration",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/200"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-25",
+      "date": "2026-10-25",
+      "status": "implemented",
+      "title": "Combat impact and the first doctrine chapter",
+      "summary": "Combat feedback was rebuilt around actual contact: HP bars, enemy attack identity, lethal hits and guard feedback follow combat events. War Table orders began using recorded progression, and the first Ghost Signal / RECON chapter contract was integrated. The founder reported the companion server startup and initial recorded chapter progress; the complete three-mission flow and Intel effect still needed acceptance.",
+      "tags": [
+        "Tactical Ops",
+        "Campaign",
+        "Combat UX"
+      ],
+      "sources": [
+        {
+          "label": "#197 — S9B doctrine chapter contract — three paths, verified progress…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/197"
+        },
+        {
+          "label": "#195 — S9A campaign orders — real goals, front priorities and persist…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/195"
+        },
+        {
+          "label": "#194 — S8 final visual cohesion — synchronized contact, hierarchy, mo…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/194"
+        },
+        {
+          "label": "#192 — S7 verified combat consequences — finish, guard, counter",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/192"
+        },
+        {
+          "label": "#187 — WIP Tactical Combat Contact P3 — physical hit response, not fu…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/187"
+        },
+        {
+          "label": "#188 — S4 single-actor choreography and truthful support actions",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/188"
+        },
+        {
+          "label": "#189 — S4 contact timing — feedback at physical impact",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/189"
+        },
+        {
+          "label": "#190 — S5 HP bars follow confirmed impact events",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/190"
+        },
+        {
+          "label": "#191 — S6 confirmed enemy attack identity — melee, heavy, ranged, jam",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/191"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-10-24",
+      "date": "2026-10-24",
+      "status": "implemented",
+      "title": "A clearer 10×7 battlefield",
+      "summary": "The Foundation client gained a server-accepted 10×7 start and resume handshake, with safeguards linking results to the correct run. Mobile HUD elements moved off the board, while 17 existing combat effect atlases gained clearer, distinct action visuals. A limited device smoke was reported as passing; full mission and device acceptance remained open.",
+      "tags": [
+        "Tactical Ops",
+        "Combat UX",
+        "Mobile"
+      ],
+      "sources": [
+        {
+          "label": "#180 — Foundation 10×7 backend-accepted handshake",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/180"
+        },
+        {
+          "label": "#183 — move status and objective HUD out of 10×7 battlefield",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/183"
+        },
+        {
+          "label": "#186 — Combat FX action identity P2 — all 17 atlases, mobile-safe",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/186"
+        },
+        {
+          "label": "#170 — S3 receipt-truth closure — match run/mission and preserve Inte…",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/170"
+        },
+        {
+          "label": "#185 — Combat FX readability P1 — soften AoE and impact overlays",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/185"
         }
       ]
     },
