@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "collected_at": "2026-12-03T10:12:58.941Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 346,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/346",
+      "merged_at": "2026-12-02T15:40:20Z",
+      "merge_sha": "6bfa71a9056433ee907ec9eabe67671a533ca663",
+      "title": "Campaign C1.0 QA RC1 — The Silent Route War Table preview"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 347,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/347",
+      "merged_at": "2026-12-02T21:05:45Z",
+      "merge_sha": "f72120c25e8ae36c8eea61f9daca3a57164473d3",
+      "title": "Campaign Visual Identity V1: compact OP03 and Cold Approach results"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
