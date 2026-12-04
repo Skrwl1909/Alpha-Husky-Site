@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "collected_at": "2026-12-04T16:57:47.745Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 348,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/348",
+      "merged_at": "2026-12-03T10:08:46Z",
+      "merge_sha": "dc0ccf124f77dc9da54fbf3ceeea2020bbf9097e",
+      "title": "OP03 Campaign Narrative & Cinematics V1"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 350,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/350",
+      "merged_at": "2026-12-03T14:16:19Z",
+      "merge_sha": "b33a2e54f03e360d978765cf2e0038d8fbee5ca6",
+      "title": "OP03 C1.1 RC1 + Cinematic Archive — final frontend release"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 349,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/349",
+      "merged_at": "2026-12-03T14:16:21Z",
+      "merge_sha": "80ab6b18bc174bb203c4278745d9f1a67725746f",
+      "title": "Campaign Cinematic Archive V1"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 352,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/352",
+      "merged_at": "2026-12-03T23:51:38Z",
+      "merge_sha": "0f2dc0abf3347aece4cd27c9cb310ca65d3d2351",
+      "title": "Tactical Ops: synchronize confirmed hit and defeat feedback"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
