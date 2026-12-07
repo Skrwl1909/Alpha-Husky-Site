@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "collected_at": "2026-12-07T21:50:20.887Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 361,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/361",
+      "merged_at": "2026-12-06T02:40:18Z",
+      "merge_sha": "92072f77a90b943f04bafa9b9c78aeac47d900c1",
+      "title": "Tactical Ops: Unified Combat Units RC2 Final"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 362,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/362",
+      "merged_at": "2026-12-06T03:00:19Z",
+      "merge_sha": "907230d5ca8458988702040b07b597b5ab345299",
+      "title": "Tactical Ops: match Default and Lunar Howl to squad scale"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 363,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/363",
+      "merged_at": "2026-12-06T03:21:36Z",
+      "merge_sha": "4ed70832b60c9786f38500347185dcc1ce160beb",
+      "title": "Tactical Ops: refine Default and Lunar squad scale"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 364,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/364",
+      "merged_at": "2026-12-06T03:32:28Z",
+      "merge_sha": "3ce5ae33b743b29268898016f72e260bf1809848",
+      "title": "Tactical Ops: increase Default and Lunar combat art by 40% from phone baseline"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 365,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/365",
+      "merged_at": "2026-12-06T10:25:54Z",
+      "merge_sha": "c9ea63994f7c95a5830d57e54d4f153fbac8c24f",
+      "title": "Tactical Ops: finalize visual combat presentation for Dead Air Staged"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
