@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "collected_at": "2026-12-08T20:22:52.686Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 367,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/367",
+      "merged_at": "2026-12-07T11:08:22Z",
+      "merge_sha": "568268071903fac1a49296b70c2f82f34482c7e6",
+      "title": "Tactical Ops: make HOUNDS activations count in Breach"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 368,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/368",
+      "merged_at": "2026-12-07T12:36:17Z",
+      "merge_sha": "63218d7af81b6b740e33674a546bda736951d176",
+      "title": "Core Gameplay Consolidation V1: shared combat cadence, PET roles and Advanced goals"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 369,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/369",
+      "merged_at": "2026-12-07T15:36:06Z",
+      "merge_sha": "812df80da0465c521dc2d1bb43f4ffe07e685ac6",
+      "title": "Pet Arena V1: Frostbound Ring, duel replay and verified passives"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 370,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/370",
+      "merged_at": "2026-12-07T17:08:58Z",
+      "merge_sha": "f9a13539d01cc35437d60d42d4ca0d8d2299a411",
+      "title": "Living Network Hub V3 — Command Network"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 371,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/371",
+      "merged_at": "2026-12-07T18:20:25Z",
+      "merge_sha": "487188754cdb2e367b2e429aea1197cc2be04c33",
+      "title": "Player Identity & Armory Premium V1"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 372,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/372",
+      "merged_at": "2026-12-07T19:24:33Z",
+      "merge_sha": "2756ed27c33581c3bb4b13c02f23f18a3f3640c4",
+      "title": "Equipment & Progression Experience V1 — Frost & Ember"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 374,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/374",
+      "merged_at": "2026-12-07T23:29:29Z",
+      "merge_sha": "793bb214751d77e3627fd5ec7eea4b6cdd948789",
+      "title": "Frost & Ember V1.2 — Inventory mobile fix and rarity prestige"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
