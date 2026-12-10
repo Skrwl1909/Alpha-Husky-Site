@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "sourceVersion": "Alpha Husky Master Bible v1.3 REVIEWED RC2 — REVIEW CANDIDATE",
+  "sourceVersion": "Alpha Husky Master Bible v1.3 + verified release evidence through 2026-12-10",
   "sourceDate": "2026-10-17",
-  "evidenceThrough": "2026-10-17",
-  "generatedFor": "Alpha Husky Public Bible v1.3 DRAFT",
+  "evidenceThrough": "2026-12-10",
+  "generatedFor": "Alpha Husky Public Bible — current product record 2026-12-10",
   "publicPolicy": {
     "purpose": "A player-facing view of current Alpha Husky product truth.",
     "statusRule": "Code, build and device/runtime evidence are not treated as the same thing.",
     "redactionRule": "Security-sensitive implementation details, tester data, private operational identifiers and exploit-sensitive internals are excluded.",
     "historyRule": "Historical evidence is preserved as history and is not presented as current LIVE truth.",
-    "publicationRule": "The 17 Oct manuscript is an evidence-review candidate. Pending story decisions are not represented as final approved prose."
+    "publicationRule": "Public product status is reconciled through 10 Dec 2026. Merge, production availability and physical-device acceptance remain separate evidence gates."
   },
   "statusLegend": [
     {
@@ -35,60 +35,60 @@
   ],
   "playNow": [
     {
-      "title": "First Signal & newcomer path",
-      "detail": "Android vc86 verified First Signal → Rustfang equip → faction selection → Blood Moon lead, with broader FTUE and account acceptance still open."
+      "title": "First session & reward loop",
+      "detail": "First Signal now leads into Relay Recovery, receipt-backed rewards, a visible Rustfang upgrade and the next Tactical objective. Controlled settlement QA confirmed one-time rewards; cross-client acceptance remains a separate gate."
     },
     {
       "title": "Tactical Ops",
-      "detail": "Broken Signal, Dead Relay and Field Ops offer missions; new full player-build power projection is not yet live."
+      "detail": "Premium Tactical Ops, active-operation recovery, HOUNDS activations and matched build-diversity work are merged into the current combat foundation."
     },
     {
-      "title": "Moon Lab",
-      "detail": "A separate 30-floor challenge that new players need not reach immediately."
+      "title": "Tactical Arena",
+      "detail": "Authenticated Relay Control duels are available from War Table. The owner completed a production 3:2 win on S26 Ultra; the latest battlefield-clarity pass is live and still awaits final physical sign-off."
     },
     {
-      "title": "Stats, gear & Pets",
-      "detail": "Earned stat points and equipment are RPG progression. The Pet evolution and consumable contracts require current runtime checks."
+      "title": "Pets & companions",
+      "detail": "Companion Den, Pet Arena V1 and durable evolution are merged. The base evolution set is preserved; queue, ranking and advanced motion follow-ups remain separately gated."
     },
     {
-      "title": "Blood Moon Tower",
-      "detail": "V3 arena/device evidence and a post-faction world lead; full-vc86 challenge was not re-verified."
+      "title": "World Map V3",
+      "detail": "World Map V3 is the default live map with the interactive V2 fallback retained. Immersive mobile gestures are merged; residual rotation stutter remains an open performance issue."
     },
     {
-      "title": "Identity & community",
-      "detail": "Skins, share cards and Pack communications stay separate from competitive stat purchases."
+      "title": "Builds, gear & identity",
+      "detail": "Pack Build Loop, premium Armory presentation and receipt-backed Forge feedback connect equipment, companions and tactical choices without changing the no-pay-to-win rule."
     }
   ],
   "flow": [
     "Enter Alpha",
     "FIRST SIGNAL",
-    "Build & gear",
-    "Explore the world",
+    "Earn & improve gear",
+    "Choose a faction",
+    "Explore World Map V3",
     "Tactical Ops",
-    "Choose your faction",
-    "Push long-form challenges",
-    "Leave a record in the living world"
+    "Tactical Arena / Pet Arena",
+    "Campaign & long-form challenges"
   ],
   "latestChanges": [
     {
-      "date": "2026-10-17",
-      "title": "Master Bible RC2 reconciled",
-      "detail": "18 chapters cross-checked; founder review remains open for disputed lore."
+      "date": "2026-12-10",
+      "title": "Tactical Arena mobile closure reached production",
+      "detail": "The owner completed a 3:2 production duel on S26 Ultra after the mobile closure. A follow-up battlefield clarity pass is now live; final physical clarity acceptance remains open."
     },
     {
-      "date": "2026-10-17",
-      "title": "Tactical stat bridge explicitly gated",
-      "detail": "Dead Relay pass preserved; current client does not yet use a fully player-derived Tactical profile."
+      "date": "2026-12-09",
+      "title": "World Map V3 became the default live map",
+      "detail": "V3 and its immersive mobile controls merged with V2 retained as a safe fallback. Rotation improved on device, with residual stutter still tracked."
     },
     {
-      "date": "2026-10-16",
-      "title": "Android vc86 focused pass",
-      "detail": "First Signal through Rustfang and faction handoff passed after backend repairs; release still on hold."
+      "date": "2026-12-08",
+      "title": "Pet progression and the reward-to-upgrade loop advanced",
+      "detail": "Companion Den/evolution, Reward Experience, Pet presentation and Pack Build Loop merged with explicit runtime boundaries for unfinished motion and queue/ranking work."
     },
     {
-      "date": "2026-10-16",
-      "title": "Tactical iOS/defeat fixes merged",
-      "detail": "Changes landed in source; iOS phone acceptance remains open."
+      "date": "2026-12-07",
+      "title": "Core combat and Pet Arena foundations consolidated",
+      "detail": "HOUNDS activation, shared combat cadence and the base Pet Arena V1 authority/presentation merged while later competitive closure work remained separately gated."
     }
   ],
   "books": [
@@ -145,20 +145,20 @@
       "title": "FTUE, Onboarding & Campaign Readiness",
       "publicTitle": "The first minutes",
       "status": "IN_TESTING",
-      "statusDetail": "Android vc86 (16 Oct) targeted first-session journey PASS after backend repair. Stats → Pets → Forge hinting is merged code; full end-to-end restart and cross-client acceptance remain open.",
-      "summary": "First Signal comes first: earn and equip Rustfang, then choose a faction and follow the Blood Moon lead.",
+      "statusDetail": "Integrated First Session and Reward Experience source is merged. Controlled worker QA verified +8 XP, +16 Bones and +8 Scrap once with an idempotent retry; physical Telegram and broader cross-client acceptance remain separate gates.",
+      "summary": "First Signal now closes into a clearer reward-and-upgrade loop: Relay Recovery settles once, Rustfang has a visible next upgrade and the next Tactical objective is exposed without forcing Moon Lab.",
       "highlights": [
-        "First Signal V2",
-        "Rustfang equip",
-        "Choose a faction",
-        "Scout hints, not forced clicks"
+        "First Signal",
+        "Relay Recovery",
+        "Rustfang upgrade",
+        "Next Tactical objective"
       ],
-      "publicLimit": "Full post-Tower FTUE and recovery paths remain open; no mandatory Moon Lab route for unprepared newcomers.",
-      "updated": "2026-10-17",
+      "publicLimit": "Controlled settlement QA is not a universal payout promise or a full account/device pass. Server receipts remain authoritative.",
+      "updated": "2026-12-08",
       "playerFacing": true,
       "evidenceBoundary": "Android vc86 (16 Oct) targeted first-session journey PASS after backend repair. Stats → Pets → Forge hinting is merged code; full end-to-end restart and cross-client acceptance remain open.",
       "canonReviewRequired": false,
-      "playerRoute": "First Signal → earn and equip Rustfang → choose faction → find Blood Moon lead."
+      "playerRoute": "Complete First Signal → recover the Relay → inspect the earned reward → improve Rustfang → continue into Tactical Ops."
     },
     {
       "id": "F03",
@@ -187,20 +187,20 @@
       "title": "Alpha Den, War Room & Tactical Briefs",
       "publicTitle": "War Table & preparation",
       "status": "IN_TESTING",
-      "statusDetail": "War Table, campaign-first operations and Hub navigation have implementation evidence, but latest cross-client persistence and presentation QA remain scoped.",
-      "summary": "The War Table connects campaign operations and rotating Field Ops while the Hub points players to relevant next steps.",
+      "statusDetail": "Premium V3, Active Operations and First Session integration are merged. Tactical Arena Early Access entered War Table on 9 Dec; leaderboard, challenge-history and later competitive closure drafts remain separate from the current release.",
+      "summary": "The War Table now connects campaign operations, rotating Field Ops, active-operation recovery and Tactical Arena entry while the Hub surfaces the next relevant goal.",
       "highlights": [
         "War Table",
-        "Campaign vs Field Ops",
-        "Saved squads",
-        "Tactical Rank"
+        "Campaign & Field Ops",
+        "Resume active operations",
+        "Tactical Arena entry"
       ],
-      "publicLimit": "War Table, Alpha Den and Hub are distinct; no fabricated progression grants.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not treat draft ranking, challenge-history or Pet Arena B/C work as shipped product.",
+      "updated": "2026-12-10",
       "playerFacing": true,
       "evidenceBoundary": "War Table, campaign-first operations and Hub navigation have implementation evidence, but latest cross-client persistence and presentation QA remain scoped.",
       "canonReviewRequired": false,
-      "playerRoute": "Select campaign missions or Field Ops from the War Table and prepare a squad."
+      "playerRoute": "Open War Table, choose campaign/Field Ops or Tactical Arena, prepare the build and resume any saved operation where supported."
     },
     {
       "id": "F05",
@@ -229,41 +229,41 @@
       "title": "Elite Missions & Tactical Combat",
       "publicTitle": "Tactical Ops",
       "status": "VERIFIED",
-      "statusDetail": "The Dead Relay three-mission Telegram completion and persistence passed 11 Oct. Fixes for iOS HUD and defeat recording merged 16 Oct; iOS-device acceptance is still open. Full account-derived Tactical P1 profile is NOT LIVE.",
-      "summary": "Broken Signal, The Dead Relay and three Field Ops form the tactical foundation. Full player-build power is not yet reflected in every battle.",
+      "statusDetail": "Integrated Production RC1 and later HOUNDS/Core Gameplay changes are merged. Tactical Build Diversity and Companion Synergy matched QA also landed; they demonstrate meaningful decision differences without certifying every device, mode or balance edge case.",
+      "summary": "Tactical Ops now combines the premium War Table flow, active-operation recovery, HOUNDS activations in Breach and matched build-diversity work across existing operations.",
       "highlights": [
-        "Broken Signal",
-        "The Dead Relay",
-        "Field Ops / War Table",
-        "Build integration pending"
+        "Premium Tactical Ops",
+        "Active Ops / resume",
+        "HOUNDS in Breach",
+        "Build diversity QA"
       ],
-      "publicLimit": "No claim of live player-stat scaling, completed balance rework or iOS fix device PASS.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not claim every operation/device is fully balanced or that unfinished Companion Motion is part of the release.",
+      "updated": "2026-12-09",
       "playerFacing": true,
       "evidenceBoundary": "The Dead Relay three-mission Telegram completion and persistence passed 11 Oct. Fixes for iOS HUD and defeat recording merged 16 Oct; iOS-device acceptance is still open. Full account-derived Tactical P1 profile is NOT LIVE.",
       "canonReviewRequired": false,
-      "playerRoute": "Play Broken Signal, Dead Relay or rotating Field Ops and learn from each turn."
+      "playerRoute": "Choose an operation, prepare the squad/build and companion, issue turn commands and resume interrupted runs where supported."
     },
     {
       "id": "F07",
       "book": "book-2",
-      "title": "Siege & PvP Duel",
-      "publicTitle": "Siege & PvP",
+      "title": "Tactical Arena, Siege & PvP Duel",
+      "publicTitle": "Tactical Arena & PvP",
       "status": "IN_TESTING",
-      "statusDetail": "Existing PvP contracts have earlier evidence; no dedicated 10–17 Oct PvP outcome/settlement full regression was found.",
-      "summary": "Edge of the Chain Siege is distinct from PvE Tactical Ops and faction-frontline systems.",
+      "statusDetail": "Arena backend #29 and frontend #389/#392/#399/#400 are merged. The owner completed a production 3:2 win in round 9 on S26 Ultra after #399 and reported a clear presentation improvement. #400 is live in production, but final physical battlefield-clarity acceptance is still pending.",
+      "summary": "Tactical Arena Early Access brings authenticated frozen-build Relay Control duels into War Table; legacy Siege/PvP remains a separate branch.",
       "highlights": [
-        "Siege",
-        "PvP duel",
-        "Territory pressure",
-        "Distinct from Field Ops"
+        "Relay Control duels",
+        "Frozen build snapshots",
+        "Replay / rematch",
+        "Owner device QA"
       ],
-      "publicLimit": "Story mentions of the Edge do not certify current PvP settlement.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not advertise ranking/leaderboards, Pet Arena B/C or Fracture Sentinel compatibility as shipped; those follow-ups remain separately gated.",
+      "updated": "2026-12-10",
       "playerFacing": true,
       "evidenceBoundary": "Existing PvP contracts have earlier evidence; no dedicated 10–17 Oct PvP outcome/settlement full regression was found.",
       "canonReviewRequired": false,
-      "playerRoute": "Explore the separate Siege branch where currently available."
+      "playerRoute": "Open Tactical Arena from War Table, preview a build, deploy and contest the Relay."
     },
     {
       "id": "F08",
@@ -292,20 +292,20 @@
       "title": "Stats, Buildcraft & Equipment",
       "publicTitle": "Stats, builds & gear",
       "status": "VERIFIED",
-      "statusDetail": "Stats 3.0 and earned first stat points have targeted evidence. RPG totals combine base + Pet + gear once; the active Tactical battle does NOT yet use a full player-derived profile.",
-      "summary": "Stats 3.0, equipment and active Pets shape RPG progression. Tactical battle still awaits a verified connection to the actual player build.",
+      "statusDetail": "Stats 3.0 remains server-backed. Pack Build Loop #382, Tactical Build Diversity #384 and Companion Synergy #386 merged; Tactical Arena freezes player-build snapshots for a duel. This does not prove identical full-build projection in every PvE mode.",
+      "summary": "Stats, gear, Pets and tactical loadout choices now connect more directly: Pack Build Loop explains the next choice and matched QA shows real Reach/Control and companion-synergy trade-offs.",
       "highlights": [
         "Stats 3.0",
-        "Base + active Pet + gear",
-        "Rustfang +1 STR",
-        "Tactical P1 not live"
+        "Pack Build Loop",
+        "Reach vs Control QA",
+        "Arena build snapshots"
       ],
-      "publicLimit": "Never double-count active-Pet stats; Tactical integration remains gated.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not infer identical stat projection across every combat mode or double-count active-Pet contributions.",
+      "updated": "2026-12-09",
       "playerFacing": true,
       "evidenceBoundary": "Stats 3.0 and earned first stat points have targeted evidence. RPG totals combine base + Pet + gear once; the active Tactical battle does NOT yet use a full player-derived profile.",
       "canonReviewRequired": false,
-      "playerRoute": "Use earned stat points, equipped gear and a selected active Pet to grow."
+      "playerRoute": "Grow base stats, equip gear, choose a companion and use build previews to understand tactical trade-offs."
     },
     {
       "id": "F09P",
@@ -313,20 +313,20 @@
       "title": "Pets, Evolution & Consumable Effects",
       "publicTitle": "Pets & companions",
       "status": "IN_TESTING",
-      "statusDetail": "Historic evolution at Pet level 15 costs 50,000 Bones, 500 Scrap and 75 Rune Dust; 17 paths passed code verifiers, not current all-path device QA. Kennel historical L1 3h/+30 XP, L2 3h/+45, L3 6h/+100. XP Surge is +25% on one next qualifying mission, not timed. Scent Trail affects mission loot; Ice Crystal is a Forge catalyst.",
-      "summary": "Adopt and activate companions, grow their levels and use them alongside your character. Evolution and consumable contracts have precise historical rules with current runtime gates.",
+      "statusDetail": "Pet Progression FE #377 / BE #28 merged. The existing 16 stock evolution routes are preserved; the starter Husky Pup evolves at level 10 for 400 Bones + 50 Scrap with no Rune Dust or bonus passive. Isolated signed QA evolved the supported routes and safely held Alpha Spirit. Queue/recovery/ranking B/C drafts remain HOLD/not deployed.",
+      "summary": "Companion Den, Pet Arena V1 and durable evolution are merged; companion form and selected passive now feed more of the visible progression and combat loop.",
       "highlights": [
-        "Adoption Center V2",
-        "Active Pet and Arena",
-        "Evolution: level 15",
-        "Kennel / consumables"
+        "Companion Den",
+        "16 stock evolution paths",
+        "Pet Arena V1",
+        "Form-aware presentation"
       ],
-      "publicLimit": "Alpha Spirit spirit_guard has no verified battle hook; Alpha Lord remains locked. Phantom Echo is not an open market. Exact live Pet catalog, evolution, Kennel and passive execution still need QA.",
-      "updated": "2026-10-17",
+      "publicLimit": "Alpha Spirit remains held. Charge/displacement-dodge/fall motion and Pet Arena B/C queue/ranking closure are not shipped.",
+      "updated": "2026-12-09",
       "playerFacing": true,
       "evidenceBoundary": "Historic evolution at Pet level 15 costs 50,000 Bones, 500 Scrap and 75 Rune Dust; 17 paths passed code verifiers, not current all-path device QA. Kennel historical L1 3h/+30 XP, L2 3h/+45, L3 6h/+100. XP Surge is +25% on one next qualifying mission, not timed. Scent Trail affects mission loot; Ice Crystal is a Forge catalyst.",
       "canonReviewRequired": false,
-      "playerRoute": "Visit Pets, adopt a companion, set the active Pet and try Pet Arena. Historical evolution and training rules require live recheck."
+      "playerRoute": "Visit Companion Den, grow and evolve a supported companion, set the active Pet and enter the base Pet Arena where available."
     },
     {
       "id": "F10",
@@ -334,41 +334,41 @@
       "title": "Economy, Currency, Loot & Upgrade",
       "publicTitle": "Economy, loot & Forge",
       "status": "VERIFIED",
-      "statusDetail": "The soft-economy contracts remain grounded in earlier implementation; Rustfang is an earned first-session reward, not repeatable free gear.",
-      "summary": "Bones, Scrap and Rune Dust support gear, upgrades and progression. HOWL is optional and cosmetics-focused.",
+      "statusDetail": "Reward Experience #375 merged. Controlled Relay Recovery QA produced +8 XP, +16 Bones and +8 Scrap once; controlled Forge QA upgraded Rustfang Lv.1→Lv.2 and Strength 1→2. Earlier campaign reward ladder/catalog work remains server-authoritative.",
+      "summary": "Bones, Scrap and Rune Dust now connect through a clearer reward-to-upgrade loop; Reward Experience presents confirmed receipts and Forge improvements without changing server economics.",
       "highlights": [
-        "Bones / Scrap / Rune Dust",
-        "Forge and upgrades",
-        "Earned loot",
+        "Receipt-backed rewards",
+        "Forge upgrade feedback",
+        "Campaign reward ladder",
         "No pay-to-win"
       ],
-      "publicLimit": "Wallet and HOWL are optional; neither buys competitive power.",
-      "updated": "2026-10-17",
+      "publicLimit": "UI never invents rewards. Controlled QA values are evidence examples, not guaranteed universal payouts.",
+      "updated": "2026-12-08",
       "playerFacing": true,
       "evidenceBoundary": "The soft-economy contracts remain grounded in earlier implementation; Rustfang is an earned first-session reward, not repeatable free gear.",
       "canonReviewRequired": false,
-      "playerRoute": "Earn Bones and materials, upgrade equipment and use the Forge."
+      "playerRoute": "Earn server-confirmed rewards, inspect the result and use materials in Forge when the authoritative upgrade is available."
     },
     {
       "id": "F11",
       "book": "book-3",
       "title": "World Exploration & RELAY-7",
-      "publicTitle": "World Map V2",
-      "status": "IN_TESTING",
-      "statusDetail": "Android vc86 displayed the post-faction map route toward Blood Moon Tower. Every Map V2 point of interest was not retested.",
-      "summary": "Explore Citadel, Blackglass Reach and Iron March with Locked Horizons reserved for future discovery.",
+      "publicTitle": "World Map V3",
+      "status": "VERIFIED",
+      "statusDetail": "World Map V3 #390 and immersive mobile controls #393 merged on 9 Dec. V3 is live by default with V2 fallback; the owner reported smoother rotation on S26 Ultra while residual stutter remains open. The production runtime manifest contains 254 pinned files.",
+      "summary": "World Map V3 is the default live exploration layer across Citadel, Blackglass Reach, Iron March and Locked Horizons, with interactive V2 retained as a safe fallback.",
       "highlights": [
-        "WORLD → region → activity",
-        "Citadel",
-        "Blackglass Reach / Iron March",
-        "Locked Horizons"
+        "V3 live by default",
+        "V2 fallback",
+        "4 regions × 24 views",
+        "Touch rotate / pinch"
       ],
-      "publicLimit": "The map is navigation, not proof of proposed geographic lore or future POIs.",
-      "updated": "2026-10-17",
+      "publicLimit": "Residual rotation stutter remains open. The visual world map does not imply every location already reacts to full player progression.",
+      "updated": "2026-12-09",
       "playerFacing": true,
       "evidenceBoundary": "Android vc86 displayed the post-faction map route toward Blood Moon Tower. Every Map V2 point of interest was not retested.",
       "canonReviewRequired": false,
-      "playerRoute": "From World Map V2, select a region and follow currently unlocked activity markers."
+      "playerRoute": "Open WORLD, rotate or pinch through the current region, select a location and fall back to V2 automatically if the V3 renderer cannot load."
     },
     {
       "id": "F12",
@@ -376,20 +376,20 @@
       "title": "World, Lore, NPC & Factions",
       "publicTitle": "Factions & the living world",
       "status": "IN_TESTING",
-      "statusDetail": "Four factions exist before the player's First Signal (D13). E01–E20 is a 20-event reconstruction, not 20 playable chapters; missing story bodies remain unrecovered.",
-      "summary": "The Chain contains four established factions and an evolving story. Published chapters, playable missions and proposed lore remain separate.",
+      "statusDetail": "Campaign Origin V2, OP03/Cinematic Archive and Immersive Cinematic Presentation V2 merged in early December. The playable thread connects Broken Signal → The Dead Relay → The Silent Route; physical/mobile acceptance and unrecovered older lore remain separate evidence boundaries.",
+      "summary": "The four factions now sit alongside a connected Campaign Origin V2 thread with cinematic transmissions and an archive, while published lore and playable story remain explicitly separate.",
       "highlights": [
-        "Echo Wardens",
-        "Inner Howl",
-        "Rogue Byte",
-        "Pack Burners"
+        "Four factions",
+        "Broken Signal → Dead Relay",
+        "The Silent Route",
+        "Cinematic Archive"
       ],
-      "publicLimit": "Part 5 final wording and D11 are unresolved; Parts 6/7, Campaign Ch6/7 and other missing bodies are not invented. Betrayal Hash perpetrator unknown.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not invent unrecovered chapters or present future Living World reactions as shipped.",
+      "updated": "2026-12-04",
       "playerFacing": true,
       "evidenceBoundary": "Four factions exist before the player's First Signal (D13). E01–E20 is a 20-event reconstruction, not 20 playable chapters; missing story bodies remain unrecovered.",
       "canonReviewRequired": true,
-      "playerRoute": "Join Echo Wardens, Inner Howl, Rogue Byte or Pack Burners and visit Faction HQ."
+      "playerRoute": "Follow campaign transmissions from War Table, then explore faction and world context without treating archive material as a forced quest chain."
     },
     {
       "id": "F13",
@@ -439,20 +439,20 @@
       "title": "Pack Comms, Community & Campaign",
       "publicTitle": "Community & Pack Comms",
       "status": "VERIFIED",
-      "statusDetail": "Community Bot v1.3 has a 2 Oct historical checkpoint; newer knowledge and timed autonomous cadence need recheck. Road to 25 7/25 is dated 30 Sep, not a current count.",
-      "summary": "In-game Pack Comms and the community Telegram bot serve different purposes; community updates must follow real builds and evidence.",
+      "statusDetail": "The current owner-confirmed Road to 25 count is 7/25. Community and public devlog activity continues, but follower/reach growth is not promoted without documented metrics.",
+      "summary": "Pack Comms and the public community remain support layers around the game, with development updates tied to real builds and owner-confirmed progress rather than inflated activity claims.",
       "highlights": [
         "Pack Comms",
-        "Community bot",
-        "Road to 25",
-        "Honest devlogs"
+        "Community Telegram",
+        "Road to 25: 7/25",
+        "Evidence-backed devlogs"
       ],
-      "publicLimit": "Never imply live community counts or bot automation PASS without fresh evidence.",
-      "updated": "2026-10-17",
+      "publicLimit": "Do not imply automated holder growth, guaranteed community reach or unverified engagement metrics.",
+      "updated": "2026-12-09",
       "playerFacing": true,
       "evidenceBoundary": "Community Bot v1.3 has a 2 Oct historical checkpoint; newer knowledge and timed autonomous cadence need recheck. Road to 25 7/25 is dated 30 Sep, not a current count.",
       "canonReviewRequired": false,
-      "playerRoute": "Join the Pack and follow evidence-backed game and community updates."
+      "playerRoute": "Join the Pack, follow development updates and use in-game Pack Comms where supported."
     },
     {
       "id": "F16",
@@ -460,20 +460,20 @@
       "title": "Badges, Titles, Cosmetics & Visual Assets",
       "publicTitle": "Identity & cosmetics",
       "status": "VERIFIED",
-      "statusDetail": "Share Studio and equipped-player artwork fixes merged in October; full older-client acceptance and seasonal art rollout remain open.",
-      "summary": "Wear skins, frames and earned titles to express your role without purchasing combat superiority.",
+      "statusDetail": "Player Identity & Armory Premium V1 and Equipment & Progression Experience V1 merged on 7 Dec, followed by a mobile inventory/rarity presentation fix. Seasonal concepts and unfinished companion motion remain separate from live identity.",
+      "summary": "Player identity now has a stronger Armory and equipment presentation, while skins, frames, badges and share cards remain cosmetic layers with no combat purchase advantage.",
       "highlights": [
-        "Badges / titles",
-        "Equipped skins",
-        "Share Studio",
-        "Seasonal concepts"
+        "Premium Armory",
+        "Equipment presentation",
+        "Skins / frames",
+        "Share cards"
       ],
-      "publicLimit": "Concept skins are not in-game items until released; cosmetics provide no gameplay advantage.",
-      "updated": "2026-10-17",
+      "publicLimit": "Concept art and unfinished motion are not live items or mechanics; cosmetics do not grant combat power.",
+      "updated": "2026-12-07",
       "playerFacing": true,
       "evidenceBoundary": "Share Studio and equipped-player artwork fixes merged in October; full older-client acceptance and seasonal art rollout remain open.",
       "canonReviewRequired": false,
-      "playerRoute": "Equip identity cosmetics and share cards where supported."
+      "playerRoute": "Inspect equipment and progression in Armory, equip supported identity cosmetics and use share cards where available."
     },
     {
       "id": "F17",
@@ -481,20 +481,20 @@
       "title": "Technical Operations, QoL & Performance",
       "publicTitle": "Engineering & proof",
       "status": "VERIFIED",
-      "statusDetail": "GitHub merge, bundle build, signed APK, backend patch and real-device acceptance are distinct. The 16 Oct same-APK retest does not certify every client or backend path.",
-      "summary": "Source merges, builds, live backend configuration and real-device acceptance are different gates.",
+      "statusDetail": "Recent releases preserve those gates: Tactical Arena #400 can be production-live while final S26 owner acceptance remains open, and World Map V3 retains V2 fallback. Draft PRs remain drafts until separately approved.",
+      "summary": "Alpha's release process explicitly separates source merge, CI/Preview, production availability and physical-device acceptance, with rollback/fallback paths kept visible.",
       "highlights": [
-        "Safe releases",
-        "Cross-client QA",
-        "Rollback",
-        "Evidence before launch"
+        "Source ≠ device PASS",
+        "CI / Preview gates",
+        "Rollback / fallback",
+        "Evidence before claims"
       ],
-      "publicLimit": "No sensitive logs, tokens, infrastructure details or unapproved production change.",
-      "updated": "2026-10-17",
+      "publicLimit": "No sensitive infrastructure details, secrets, private tester data or unapproved production changes are published.",
+      "updated": "2026-12-10",
       "playerFacing": false,
       "evidenceBoundary": "GitHub merge, bundle build, signed APK, backend patch and real-device acceptance are distinct. The 16 Oct same-APK retest does not certify every client or backend path.",
       "canonReviewRequired": false,
-      "playerRoute": "Read current dated release checkpoints before treating a feature as accepted."
+      "playerRoute": "Read the dated Build Log and current dossier status before treating a merged or previewed feature as fully accepted."
     }
   ]
 }

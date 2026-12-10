@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import path from 'node:path';
 
 const dateRx=/^\d{4}-\d{2}-\d{2}$/;
-const allowed=['Skrwl1909/alpha-husky-webapp','Skrwl1909/Alpha-Husky-Site'];
+const allowed=['Skrwl1909/alpha-husky-webapp','Skrwl1909/alpha-husky-backend','Skrwl1909/Alpha-Husky-Site'];
 function validDate(d){return typeof d==='string'&&dateRx.test(d)&&!Number.isNaN(Date.parse(d+'T12:00:00Z'));}
 function validUrl(str){
   try {
