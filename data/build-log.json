@@ -1,7 +1,193 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T15:19:43.675Z",
+  "updated_at": "2026-12-10",
   "entries": [
+    {
+      "id": "merged-2026-12-10",
+      "date": "2026-12-10",
+      "status": "implemented",
+      "title": "Tactical Arena reaches production mobile closure; battlefield clarity gets a second pass",
+      "summary": "Mobile Experience & Discoverability Closure #399 merged and reached production build 3.9.27. The owner then completed a 3:2 victory in round nine on S26 Ultra and reported a clear presentation improvement, while flagging overlay collisions around the Relay. Battlefield Visual Clarity #400 followed with a quieter observation grid, contextual legal cells, foot-level team/activation/HP cues, integrated Relay floor treatment and uniform action buttons. It is live in production build 3.9.28; final physical S26 clarity acceptance remains open. No combat rules or backend mechanics changed.",
+      "tags": [
+        "Tactical Arena",
+        "Mobile UX",
+        "Combat Presentation"
+      ],
+      "sources": [
+        {
+          "label": "#399 — Mobile Experience & Discoverability Closure V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/399"
+        },
+        {
+          "label": "#400 — Battlefield Visual Clarity & Overlay Pass",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/400"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-09",
+      "date": "2026-12-09",
+      "status": "implemented",
+      "title": "World Map V3 goes live while Tactical Arena enters War Table",
+      "summary": "World Map V3 #390 and the immersive mobile-gesture follow-up #393 merged, with V3 now the default live map and V2 retained as a fallback. The owner saw smoother rotation on S26 Ultra, although residual stutter remains open. In parallel, Tactical Arena Early Access backend #29 and frontend #389 entered War Table, followed by premium touch combat #392. The base Arena path is real; later ranking/history and Pet Arena B/C work remains separately gated.",
+      "tags": [
+        "World Map V3",
+        "Tactical Arena",
+        "War Table"
+      ],
+      "sources": [
+        {
+          "label": "#390 — World Map V3 production integration",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/390"
+        },
+        {
+          "label": "#393 — World Map V3 immersive exploration",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/393"
+        },
+        {
+          "label": "#389 — Tactical Arena V1 Early Access",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/389"
+        },
+        {
+          "label": "Backend #29 — authenticated frozen Relay duels",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/29"
+        },
+        {
+          "label": "#392 — premium touch combat and preparation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/392"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-08",
+      "date": "2026-12-08",
+      "status": "implemented",
+      "title": "Pet progression, evolution and reward presentation connect the next loop",
+      "summary": "Reward Experience #375 merged with receipt-backed reward and Forge presentation. Pet Progression & Evolution #377 with backend #28 added a durable Companion Den evolution path while preserving the existing 16 stock routes; the starter Husky Pup evolves at level 10 for 400 Bones and 50 Scrap, while Alpha Spirit remains safely held. Pet Presentation #378, Pack Build Loop #382 and companion event/form presentation #381/#383 also merged. Advanced companion motion and Pet Arena B/C queue/ranking closure remain unfinished.",
+      "tags": [
+        "Pets",
+        "Progression",
+        "Rewards",
+        "Pack Build"
+      ],
+      "sources": [
+        {
+          "label": "#375 — Reward Experience V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/375"
+        },
+        {
+          "label": "#377 — Pet Progression & Evolution V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/377"
+        },
+        {
+          "label": "Backend #28 — durable canonical evolution",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/28"
+        },
+        {
+          "label": "#382 — Pack Build Loop V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/382"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-07",
+      "date": "2026-12-07",
+      "status": "implemented",
+      "title": "Core gameplay consolidation and Pet Arena V1 land together",
+      "summary": "HOUNDS activation in Breach and the shared Core Gameplay Consolidation merged across frontend/backend, then the base Pet Arena V1 authority and Frostbound Ring presentation followed. The same day also brought Living Network Hub V3, premium Armory identity and equipment/progression presentation. These are merged foundations; later competitive queue/ranking recovery work and unfinished pet motion remain separate.",
+      "tags": [
+        "Core Gameplay",
+        "Pet Arena",
+        "Hub",
+        "Armory"
+      ],
+      "sources": [
+        {
+          "label": "#367 — HOUNDS activation in Breach",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/367"
+        },
+        {
+          "label": "#368 — Core Gameplay Consolidation V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/368"
+        },
+        {
+          "label": "#369 — Pet Arena V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/369"
+        },
+        {
+          "label": "Backend #27 — Pet Arena authority",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/27"
+        },
+        {
+          "label": "#370 — Living Network Hub V3",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/370"
+        },
+        {
+          "label": "#371 — Player Identity & Armory Premium V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/371"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-06",
+      "date": "2026-12-06",
+      "status": "implemented",
+      "title": "Combat presentation and unit scale close around the integrated release",
+      "summary": "Unified Combat Units RC2 Final merged, followed by phone-driven scale corrections for the Default and Lunar squads and a final combat-presentation pass. The changes focused on readable contact, hit/defeat timing and character scale rather than new combat rules.",
+      "tags": [
+        "Combat Presentation",
+        "Mobile",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#361 — Unified Combat Units RC2 Final",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/361"
+        },
+        {
+          "label": "#364 — +40% Default/Lunar combat art from phone baseline",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/364"
+        },
+        {
+          "label": "#365 — final visual combat presentation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/365"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-04",
+      "date": "2026-12-04",
+      "status": "implemented",
+      "title": "Campaign Origin, cinematic presentation and replay rewards move into one chain",
+      "summary": "Campaign Origin V2, OP03/Cinematic Archive and Immersive Cinematic Presentation V2 merged around the Broken Signal → Dead Relay → Silent Route thread. Campaign Reward Ladder phases added first-clear previews/receipts and authoritative rewarded replay/training. The work connects narrative presentation and progression, while physical/mobile acceptance remains evidence-scoped rather than assumed.",
+      "tags": [
+        "Campaign",
+        "Cinematics",
+        "Reward Ladder"
+      ],
+      "sources": [
+        {
+          "label": "#350 — OP03 + Cinematic Archive",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/350"
+        },
+        {
+          "label": "#351 — Campaign Origin V2 RC1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/351"
+        },
+        {
+          "label": "#354 — Immersive Cinematic Presentation V2",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/354"
+        },
+        {
+          "label": "#355 — Campaign Reward Ladder Phase 1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/355"
+        },
+        {
+          "label": "#356 — Rewarded Replay and Training",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/356"
+        }
+      ]
+    },
     {
       "id": "merged-2026-12-01",
       "date": "2026-12-01",
