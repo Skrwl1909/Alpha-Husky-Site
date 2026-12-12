@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "collected_at": "2026-12-12T01:29:12.088Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 412,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/412",
+      "merged_at": "2026-12-11T14:44:37Z",
+      "merge_sha": "1e054b0964826d4e3fd3e359f6fcfc49dc16a105",
+      "title": "Equipment Instance Integrity P0: exact copy UX (draft / HOLD)"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 413,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/413",
+      "merged_at": "2026-12-11T16:53:47Z",
+      "merge_sha": "10fc4972cefa3c56a855d1b1ea6a6db910e610c7",
+      "title": "World Map V3: Expanded Frontier overview"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 414,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/414",
+      "merged_at": "2026-12-11T17:08:26Z",
+      "merge_sha": "4fa044a0567f987325651a5d1ccf73e07a0d29f3",
+      "title": "Tactical VFX #411 · current-main release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 415,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/415",
+      "merged_at": "2026-12-11T17:19:19Z",
+      "merge_sha": "d942601533cd5163ec4ecbf7a7c3c414f5bcd42b",
+      "title": "Frostbound #403 · current-main release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 416,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/416",
+      "merged_at": "2026-12-11T21:44:53Z",
+      "merge_sha": "06a80389f9dc915119604ba3219e96109f351bab",
+      "title": "Continuous Citadel: stable detail handoff and release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 417,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/417",
+      "merged_at": "2026-12-11T22:15:00Z",
+      "merge_sha": "b0b2b5777de0b5240572521306c98ac9c207a58d",
+      "title": "Living Neural Chamber: current-base release candidate (#409 successor)"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 418,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/418",
+      "merged_at": "2026-12-11T22:36:31Z",
+      "merge_sha": "b9de087d4b789ee098386cc9d531202d2b554832",
+      "title": "Icy Wolf: independent Pet Arena motion release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 420,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/420",
+      "merged_at": "2026-12-11T23:34:43Z",
+      "merge_sha": "b43efc0d5b7a69e89e9defb4d626cd58fba97e26",
+      "title": "Unified Continuous World: consolidated landscapes including Locked Horizons"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 419,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/419",
+      "merged_at": "2026-12-11T23:34:45Z",
+      "merge_sha": "332ad871800621c0020adaedab8187376e043c96",
+      "title": "Unified Continuous World: Blackglass Reach and Iron March"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
