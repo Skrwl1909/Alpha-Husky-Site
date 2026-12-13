@@ -72,3 +72,12 @@ if (archiveIntro && !document.querySelector('.bible-history-callout')) {
   callout.innerHTML = 'Looking for the current product state? <a class="text-link" href="/bible.html">Open the Project Bible ↗</a>';
   archiveIntro.insertAdjacentElement('afterend', callout);
 }
+
+/* Keep the official Android route discoverable on secondary pages without repeating release details. */
+document.querySelectorAll('.site-footer nav').forEach(nav => {
+  if (nav.querySelector('a[href="/android/"]')) return;
+  const link = document.createElement('a');
+  link.href = '/android/';
+  link.textContent = 'Android';
+  nav.prepend(link);
+});

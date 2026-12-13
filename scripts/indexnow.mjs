@@ -12,8 +12,8 @@ const deps = {
 const sitemap = readFileSync('sitemap.xml','utf8');
 const pages = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => {
  const u = new URL(m[1]);
- if (u.origin !== origin || u.search || u.hash || !/^\/(?:[a-z0-9-]+\.html)?$/.test(u.pathname)) throw Error('Invalid sitemap URL');
- return {url:u.href,path:u.pathname.slice(1)||'index.html'};
+ if (u.origin !== origin || u.search || u.hash || (u.pathname !== '/android/' && !/^\/(?:[a-z0-9-]+\.html)?$/.test(u.pathname))) throw Error('Invalid sitemap URL');
+ return {url:u.href,path:u.pathname==='/android/'?'android/index.html':u.pathname.slice(1)||'index.html'};
 });
 const all = process.env.INDEXNOW_ALL === 'true';
 const dry = process.env.INDEXNOW_DRY_RUN !== 'false';
@@ -33,7 +33,7 @@ async function matches(path, remotePath=path) {
 const gate = async()=> {
  if (!await matches(key+'.txt')) return false;
  for (const p of selected) {
-  if (!await matches(p.path,p.path==='index.html'?'':p.path)) return false;
+  if (!await matches(p.path,new URL(p.url).pathname.slice(1))) return false;
   for (const d of deps[p.path]||[]) if (!await matches(d)) return false;
  }
  return true;
