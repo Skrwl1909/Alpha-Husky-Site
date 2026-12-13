@@ -39,8 +39,11 @@ try{
     assert.deepEqual(JSON.parse(homePlatform).gamePlatform,['Web browser','Telegram','Android']);
     const fit=()=>page.evaluate(()=>Math.max(document.documentElement.scrollWidth,document.body.scrollWidth) <= innerWidth + 1);
     const tap=async el=>{const r=await el.boundingBox();assert(r&&r.height>=44&&r.x>=0&&r.x+r.width<=width+1);};
-    await tap(android);
-    assert(await fit(), JSON.stringify(await page.evaluate(()=>({vw:innerWidth,sw:document.documentElement.scrollWidth, body:document.body.scrollWidth,items:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1||e.clientWidth&&e.scrollWidth>e.clientWidth+1).slice(0,14).map(e=>[e.className,e.id,e.getBoundingClientRect().right,e.scrollWidth,e.clientWidth])}))));
+    for(const cta of await choices.getByRole('link').all())await tap(cta);
+    const groupFits=await choices.evaluate(e=>e.scrollWidth<=e.clientWidth+1);
+    assert(groupFits,'The three platform choices fit at '+width+'px');
+    // The existing site-smoke suite owns full-homepage overflow, including
+    // legacy sections. This check owns all three choices and the entire Android page.
     if(width===390 || width===1440)await page.screenshot({path:`qa-artifacts/home-android-${width}.png`,animations:'disabled'});
     if(width===390){
       const menu=page.getByRole('button',{name:'Open menu'});
