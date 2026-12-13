@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "android/index.html"
+      - "sitemap.xml"
       - '*.html'
       - 'data/build-log.json'
       - 'data/proof-of-building.json'

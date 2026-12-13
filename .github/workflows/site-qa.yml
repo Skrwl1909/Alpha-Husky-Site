@@ -2,6 +2,8 @@ name: Website QA (Playwright)
 on:
   pull_request:
     paths:
+      - "android/**"
+      - "sitemap.xml"
       - "index.html"
       - "proof-of-building.html"
       - "data/proof-of-building.json"
@@ -34,6 +36,8 @@ jobs:
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/howl-http.log 2>&1 &
           sleep 3
+      - name: Verify Android distribution entry and metadata
+        run: node qa/android-download.mjs
       - name: Test viewport responsiveness, assets and navigation
         run: node qa/site-smoke.mjs
       - name: Upload visual QA screenshots and JSON

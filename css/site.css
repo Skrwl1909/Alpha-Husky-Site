@@ -34,3 +34,20 @@
 .appboard-award img{display:block;width:100%;max-width:461px;height:auto;object-fit:contain;object-position:left center}
 @media(max-width:800px){.appboard-award{padding:1rem}}
 @media(max-width:600px){.appboard-awards{grid-template-columns:1fr}.appboard-award{padding:1rem 1.2rem}}
+
+/* Official platform choices. Keep browser and Telegram visible beside Android. */
+.platform-actions {display:flex;flex-wrap:wrap;align-items:stretch;gap:.6rem;}
+.platform-actions .button {min-height:48px;gap:.55rem;padding:.6rem .95rem;white-space:normal;text-align:center;}
+.platform-actions .button-android {background:#171d23;color:#f7dbad;border-color:#e9bf83;}
+.platform-actions .button-android:hover {background:#2e2922;color:#fff1d6;}
+.platform-actions .button-platform {background:#111b23;color:#e0eaf0;border-color:#81929c;}
+.platform-actions .button-platform:hover {background:#263640;color:white;}
+.platform-actions-end {justify-content:center;}
+.hero-world-link {margin-top:.45rem;min-height:40px;}
+@media(max-width:600px) {
+  .hero-actions.platform-actions {margin-top:1.2rem;}
+  .platform-actions {max-width:405px;display:grid;grid-template-columns:1fr 1fr;}
+  .platform-actions .button-android {grid-column:1/-1;grid-row:1;}
+  .platform-actions-end {margin-inline:auto;}
+  .platform-actions .button {padding:.6rem .45rem;font-size:.82rem;}
+}

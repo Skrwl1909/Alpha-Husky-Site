@@ -1,0 +1,63 @@
+/* Android landing. The APK remains on GitHub Releases. */
+.android-hero {
+  isolation:isolate;position:relative;
+  background:linear-gradient(90deg,#080d12fa 1%,#080d12d9 43%,#080d126e 100%),
+    linear-gradient(0deg,#080d12 0%,transparent 42%),url('/assets/event/bloodmoon-hero.webp') 63% 41%/cover no-repeat;
+  border-bottom:1px solid var(--line);
+}
+.android-hero-layout {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:clamp(2rem,7vw,7.5rem);
+  align-items:center;padding-block:clamp(3rem,7vw,7rem);
+}
+.android-hero h1 {font-size:clamp(3.6rem,8.5vw,7.6rem);margin:0 0 1.1rem;}
+.android-lede {max-width:38ch;color:#e1e9eb;font-size:clamp(1rem,1.75vw,1.2rem);margin:0;line-height:1.45;}
+.android-release {
+  min-width:0;padding:clamp(1rem,3vw,1.9rem);
+  background:linear-gradient(145deg,#19242beF,#0b1218fa 75%);
+  border:1px solid #705d42;border-top:2px solid var(--gold);
+  box-shadow:0 1.2rem 4rem #0007;
+}
+.android-release .eyebrow,.android-panel .eyebrow {margin-bottom:.7rem;font-size:.72rem;}
+.android-release h2,.android-panel h2 {font-size:clamp(1.9rem,4vw,2.75rem);margin:0 0 1rem;}
+.android-build {display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin:0 0 1rem;}
+.android-build div {padding:.55rem .65rem;background:#080f16;border:1px solid var(--line);min-width:0;}
+.android-build dt,.android-integrity dt {font-size:.68rem;letter-spacing:.11em;font-weight:700;text-transform:uppercase;color:var(--muted);}
+.android-build dd {margin:.1rem 0 0;font-weight:700;font-variant-numeric:tabular-nums;}
+.android-muted {font-weight:400;font-size:.79em;color:var(--muted);}
+.android-download {width:100%;gap:1rem;min-height:54px;text-align:center;}
+.android-note {margin:.63rem 0 0;color:var(--muted);font-size:.82rem;line-height:1.45;}
+.android-release-links {display:flex;align-items:center;flex-wrap:wrap;gap:0 1rem;margin:.38rem 0 0;}
+.android-release-links a {display:inline-flex;align-items:center;gap:.25em;min-height:44px;font-size:.85rem;}
+.android-release-links a,.android-panel a {color:#eed5ad;text-decoration:underline;text-underline-offset:.18em;}
+.android-scan {display:flex;gap:.8rem;align-items:center;border-top:1px solid var(--line);padding-top:.85rem;margin-top:.25rem;}
+.android-scan img {display:block;flex:none;background:#fff;image-rendering:pixelated;}
+.android-scan p {color:var(--muted);font-size:.8rem;margin:0;line-height:1.5;}
+.android-scan strong,.android-panel strong {color:var(--text);}
+.android-guide {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding-block:clamp(2rem,5.2vw,4.5rem);}
+.android-panel {min-width:0;padding:clamp(1rem,3vw,1.9rem);border:1px solid var(--line);background:linear-gradient(140deg,#131f27,#0d161f 85%);}
+.android-panel p,.android-panel li {color:#c6d3db;font-size:.96rem;line-height:1.55;}
+.android-panel p:last-child {margin:0;}
+.android-panel ol {padding-inline-start:1.3rem;margin:0 0 .9rem;}
+.android-panel li {padding-inline-start:.2rem;margin-bottom:.55rem;}
+.android-integrity {grid-column:1/-1;}
+.android-integrity dl {display:grid;grid-template-columns:minmax(5.5rem,max-content) minmax(0,1fr);align-items:baseline;gap:.5rem 1rem;margin:0;padding:1rem;background:#080f16;border:1px solid var(--line);}
+.android-integrity dd {margin:0;min-width:0;overflow-wrap:anywhere;font-size:.87rem;}
+.android-integrity code {color:#e9d4b3;user-select:all;}
+.android-integrity #android-sha256 {word-break:break-all;}
+.android-other {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.7rem 1.2rem;padding:0 0 3rem;}
+.android-other p {margin:0;color:var(--muted);}
+.android-other div {display:flex;flex-wrap:wrap;align-items:center;gap:1rem;}
+@media(max-width:800px) {
+  .android-hero-layout {grid-template-columns:minmax(0,1fr);gap:1.25rem;}
+  .android-hero {background-position:66% center;}
+  .android-release {max-width:560px;}
+  .android-guide {grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:600px) {
+  .android-hero-layout {padding-block:1.75rem 2rem;}
+  .android-hero h1 {font-size:clamp(2.9rem,13vw,4.9rem);margin-bottom:.6rem;}
+  .android-hero-copy>.eyebrow {margin-bottom:.58rem;}
+  .android-scan {display:none;}
+  .android-integrity dl {grid-template-columns:minmax(0,1fr);gap:.22rem;}
+  .android-integrity dd:not(:last-child) {margin-bottom:.45rem;}
+}
