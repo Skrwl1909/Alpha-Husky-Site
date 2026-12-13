@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "collected_at": "2026-12-13T00:04:11.832Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 422,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/422",
+      "merged_at": "2026-12-12T11:07:53Z",
+      "merge_sha": "5def9395641d3716a8d4f85b18ea38c9b1757a86",
+      "title": "Living Mission Encounters V1 · Old Guard Resistance"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 423,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/423",
+      "merged_at": "2026-12-12T11:57:13Z",
+      "merge_sha": "6ec3e39df5e2e1a90c94ff498083cc7953283ecf",
+      "title": "Tactical Arena Combat Presence V2 · mobile formations and confirmed impacts"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 421,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/421",
+      "merged_at": "2026-12-12T12:33:50Z",
+      "merge_sha": "c0ae0c61a23e11e70e3851d5cee3fd99f523fb27",
+      "title": "Organic Companion Motion: Husky Alpha attack"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 424,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/424",
+      "merged_at": "2026-12-12T15:01:24Z",
+      "merge_sha": "4d7c2be872db8e95a58ba386d6d2891cb542ad35",
+      "title": "Howl Pressure V1 · Tactical Ops"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 425,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/425",
+      "merged_at": "2026-12-12T15:38:57Z",
+      "merge_sha": "b638927e67d5d565b30673d638f83d35cca03ffc",
+      "title": "Arena Discovery P0: find, train and join from Hub"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 426,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/426",
+      "merged_at": "2026-12-12T16:32:05Z",
+      "merge_sha": "56fdb829ae0f7f353f0f1aca5e3eebcd25e11115",
+      "title": "Living Missions · Lost Pack Signal, Signal Echo Trace and Buried Supply Signal"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 427,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/427",
+      "merged_at": "2026-12-12T23:38:41Z",
+      "merge_sha": "eba70733dd2ff733eb8d8f95c8fe98f52dff2f8e",
+      "title": "Arena engagement and confirmed own-ticket status"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
