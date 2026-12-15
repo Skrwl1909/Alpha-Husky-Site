@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "collected_at": "2026-12-05T17:11:12.993Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 353,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/353",
+      "merged_at": "2026-12-04T01:37:33Z",
+      "merge_sha": "4f884b0a6d68e95c818bc7ff7bc918fc7fe078bc",
+      "title": "Fix Cinematic Archive layout on mobile"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 354,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/354",
+      "merged_at": "2026-12-04T02:06:32Z",
+      "merge_sha": "ca1a0e485fe5fc7bb9537cae4e4cb12b304086a4",
+      "title": "Campaign: Immersive Cinematic Presentation V2"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 351,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/351",
+      "merged_at": "2026-12-04T11:37:53Z",
+      "merge_sha": "3c4248b6a643da05f3efee8fd247f45d36a9f030",
+      "title": "Campaign Origin V2 RC1: War Table transmissions and OP01–OP02 continuity"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 355,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/355",
+      "merged_at": "2026-12-04T12:45:56Z",
+      "merge_sha": "4a100dbb352b4bb6161f5943aee3d2fc5c04bd68",
+      "title": "Campaign Reward Ladder B+ Phase 1: previews, claims and receipts"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 356,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/356",
+      "merged_at": "2026-12-04T14:39:01Z",
+      "merge_sha": "74e90ce761be6530abadb7a98ee201390a446911",
+      "title": "Campaign Reward Ladder B+ Phase 2: Rewarded Replay and Training"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
