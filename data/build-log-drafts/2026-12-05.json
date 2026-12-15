@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "collected_at": "2026-12-06T17:05:02.813Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 357,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/357",
+      "merged_at": "2026-12-05T12:25:36Z",
+      "merge_sha": "755adae2eee97a9e43036a5fda2a9e981282918b",
+      "title": "Tactical Ops Premium Experience V3 — independent release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 360,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/360",
+      "merged_at": "2026-12-05T20:14:57Z",
+      "merge_sha": "023b6ed8f2651177e8e644383c1fd3184828ae99",
+      "title": "Integrated Production RC1 — Tactical Ops, First Session and Combat Motion"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 358,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/358",
+      "merged_at": "2026-12-05T20:14:59Z",
+      "merge_sha": "22f82873775a7bee64d6c8b783e0b6cb53605853",
+      "title": "Active Operations / Resume RC2 on Tactical Ops V3"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 359,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/359",
+      "merged_at": "2026-12-05T20:14:59Z",
+      "merge_sha": "22f82873775a7bee64d6c8b783e0b6cb53605853",
+      "title": "First Session Closure RC2: verified next operation on Premium V3"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
