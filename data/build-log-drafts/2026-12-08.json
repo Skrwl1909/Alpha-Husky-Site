@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "collected_at": "2026-12-09T23:25:44.498Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 375,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/375",
+      "merged_at": "2026-12-08T09:34:40Z",
+      "merge_sha": "217ac00b64479dda785a0798784b238a7efb1938",
+      "title": "Reward Experience V1: Earn. Improve. Return."
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 377,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/377",
+      "merged_at": "2026-12-08T14:31:57Z",
+      "merge_sha": "100f4d4286425870dbf3148e3b956c186aeb40ce",
+      "title": "Pet Progression & Evolution V1: Companion Den"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 379,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/379",
+      "merged_at": "2026-12-08T17:51:54Z",
+      "merge_sha": "5b148624b6b8f1a65b43454e784656a1a873bfac",
+      "title": "Player Progression Journey V1: compare the next available goals"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 378,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/378",
+      "merged_at": "2026-12-08T18:32:23Z",
+      "merge_sha": "0719bcd6cfd905817a45de09c3519b1549370902",
+      "title": "Pet Presentation V1 — Companion Den and Frostbound Ring"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 380,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/380",
+      "merged_at": "2026-12-08T20:46:33Z",
+      "merge_sha": "41e4d2ff72b5981afc3d2c82e87e7a0960559d78",
+      "title": "Hotfix: keep Your Next Move stable while opening an activity"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 382,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/382",
+      "merged_at": "2026-12-08T21:52:21Z",
+      "merge_sha": "6b1709dbcfab688c3f82591aa2f372f33e7c7603",
+      "title": "Pack Build Loop V1: explain Rend and Reach Rend in the next brief"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 381,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/381",
+      "merged_at": "2026-12-08T22:32:46Z",
+      "merge_sha": "042cc6b04fd40fa51cef6a3be2eb96e141e3195b",
+      "title": "Companion Visual: show the confirmed duel event on its target"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
