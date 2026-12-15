@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "collected_at": "2026-11-30T21:23:41.711Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 338,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/338",
+      "merged_at": "2026-11-29T10:24:45Z",
+      "merge_sha": "3b67b44783456bcf64937bbb988ec874a0035283",
+      "title": "Signal Atlas V3: certified specialization release candidate"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 339,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/339",
+      "merged_at": "2026-11-29T18:46:05Z",
+      "merge_sha": "54865057e3a2e7de98ad6d1cb9ee4fbbf72be148",
+      "title": "Signal Atlas V3 — visual & interaction polish"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
