@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "collected_at": "2026-12-15T05:01:55.598Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 437,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/437",
+      "merged_at": "2026-12-14T11:06:11Z",
+      "merge_sha": "855be67fc9eed19b200abad08c3e3ee07f532f49",
+      "title": "Premium Tactical Gameplay V1: planted stride and confirmed reactions"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 432,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/432",
+      "merged_at": "2026-12-14T11:06:12Z",
+      "merge_sha": "2c855b9e83f7f52354a7c21e39c908700566afe3",
+      "title": "Tactical Ops Visual Breakthrough V2 · Dead Relay art slice"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 439,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/439",
+      "merged_at": "2026-12-14T14:33:07Z",
+      "merge_sha": "61389576f84916654e67b59c3a9efac00d95e57d",
+      "title": "Character Factory V1: Standard live Alpha"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 440,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/440",
+      "merged_at": "2026-12-14T15:13:06Z",
+      "merge_sha": "50bcff19cc00e5447924425da48df8774508566f",
+      "title": "Tactical Gameplay Director V1: battlefield choices, rematch and ally poses"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 441,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/441",
+      "merged_at": "2026-12-14T15:57:16Z",
+      "merge_sha": "b4c4242b8ad206e771bd8b86a83bc672ef7d0984",
+      "title": "Tactical Ops: confirmed Hound attacks and Carrier Jam practice rematch"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 442,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/442",
+      "merged_at": "2026-12-14T16:43:43Z",
+      "merge_sha": "2889af91a351ab76e6785454a325a20d27d304bc",
+      "title": "Tactical Ops: authored left CNC/Shadow and stable ACTIVE marker"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 443,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/443",
+      "merged_at": "2026-12-14T21:11:01Z",
+      "merge_sha": "8d9a26bf7609cb78626d13d4c88944ad484bcffb",
+      "title": "Silent Route replay return and verified Character Factory clips"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
