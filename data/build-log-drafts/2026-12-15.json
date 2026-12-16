@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "collected_at": "2026-12-16T03:42:45.496Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 444,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/444",
+      "merged_at": "2026-12-15T00:05:45Z",
+      "merge_sha": "efc2f51b2be3080d34cdacb0255e9b57e5e72061",
+      "title": "Special Ops: connect existing reward, mastery and collection paths"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 445,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/445",
+      "merged_at": "2026-12-15T10:11:14Z",
+      "merge_sha": "940f947b9ca34e48e5009cc4ba8a61b97b36e1b1",
+      "title": "Permanent Mastery V1: acquire Tactical badges from confirmed results"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 446,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/446",
+      "merged_at": "2026-12-15T10:27:10Z",
+      "merge_sha": "33cf74d9f54e5347cb97effff3fdac8c3c73c49d",
+      "title": "Ship accepted Astra V1 Tactical Ops presentation"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 447,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/447",
+      "merged_at": "2026-12-15T10:42:39Z",
+      "merge_sha": "abc7a01832fe605702dcadf17330ecc47fba937f",
+      "title": "Show verified shard deficits and existing equipment acquisition terms"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 448,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/448",
+      "merged_at": "2026-12-15T10:57:03Z",
+      "merge_sha": "e79fe7ad72399a8ee7cdaf039301d0293866cdf8",
+      "title": "Show account-specific Campaign Replay gear and shard paths"
+    },
+    {
+      "repository": "Skrwl1909/Alpha-Husky-Site",
+      "pr_number": 64,
+      "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/64",
+      "merged_at": "2026-12-15T11:39:42Z",
+      "merge_sha": "1bcd139f7d5f952c5d590744f53e27a6d0e330d7",
+      "title": "Add PixelPicked live verification badge"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 450,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/450",
+      "merged_at": "2026-12-15T13:32:42Z",
+      "merge_sha": "a838a7c2e6324fca1608da7522112b5d1d6bbf2e",
+      "title": "Mastery: show Halo availability and the earned BEAST milestone"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 449,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/449",
+      "merged_at": "2026-12-15T15:57:27Z",
+      "merge_sha": "f551081ab18ba9a3def2b25adce706d17e6db73a",
+      "title": "Display actual eligible equipment from the authenticated Campaign Replay guide"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 452,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/452",
+      "merged_at": "2026-12-15T21:11:26Z",
+      "merge_sha": "e77f4e946ae3428436d99040929490dbc46d16b0",
+      "title": "Burned Archive: show permanent honors and confirmed unlocks"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 453,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/453",
+      "merged_at": "2026-12-15T21:25:44Z",
+      "merge_sha": "f65c7d4647488fe7cd94ca6e4cc71aab3f76ed35",
+      "title": "Next Battle Loop V1: review a training duel after defeat"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 454,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/454",
+      "merged_at": "2026-12-15T21:39:57Z",
+      "merge_sha": "b7d55eed1a5df2faba25cbb15f0d00aca6238532",
+      "title": "Pet Arena: route generic Mini App invitations to the Arena"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 455,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/455",
+      "merged_at": "2026-12-15T23:51:22Z",
+      "merge_sha": "0a56ef904490c5e869dee06a025b9b91ad56d6f8",
+      "title": "Preview the next Last Howl goal before deploying"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
