@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "collected_at": "2026-12-17T15:03:08.033Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 456,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/456",
+      "merged_at": "2026-12-16T10:23:13Z",
+      "merge_sha": "5b1e7040efcc2dd5ae3f3d68208da5668d37ad19",
+      "title": "Recovery Wheel RC3 · frontend presentation and runtime assets"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 457,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/457",
+      "merged_at": "2026-12-16T12:15:21Z",
+      "merge_sha": "0ad523cae702a743a795b864a10572b07482771c",
+      "title": "P2: gated Offline Practice in the existing Pet Arena"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
