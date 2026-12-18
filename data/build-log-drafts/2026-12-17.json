@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "collected_at": "2026-12-18T14:58:59.686Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 459,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/459",
+      "merged_at": "2026-12-17T10:50:04Z",
+      "merge_sha": "2be393e9bde4cfa07462b3b127bf440c42d8bf1e",
+      "title": "Unified Persistent Pet Arena V2 — capability-gated frontend"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 460,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/460",
+      "merged_at": "2026-12-17T12:13:12Z",
+      "merge_sha": "b338d0522ac5d31b0b51f1b6ce2d91705de2734e",
+      "title": "Pet Arena V2 — ranked finder and companion-motion closure [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 461,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/461",
+      "merged_at": "2026-12-17T12:38:49Z",
+      "merge_sha": "5995172ef10aa45dee9a430274e363e68f76d0c0",
+      "title": "Pet Arena V2 — mobile Lite combat movement and named rivals [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 462,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/462",
+      "merged_at": "2026-12-17T13:41:31Z",
+      "merge_sha": "f96cda51d0b97bf43223529c782c01c2a77d212d",
+      "title": "Pet Arena V2 — unified Frostbound Hall and ranked eligibility [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 463,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/463",
+      "merged_at": "2026-12-17T14:08:28Z",
+      "merge_sha": "65852737a99afe8637dc3c39a8b3f4e6d7deb3bb",
+      "title": "Restore the approved base Icy Wolf portrait [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 464,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/464",
+      "merged_at": "2026-12-17T14:41:41Z",
+      "merge_sha": "735cd3ddb6f9fc6460853ec04c3c3b1519a5bd99",
+      "title": "Field Mailbox: ranked companion defense reports [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
