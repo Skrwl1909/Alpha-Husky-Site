@@ -26,6 +26,7 @@ try {
     const src=await page.locator('.legacy-hero-art img').evaluate(i=>i.currentSrc);
     assert(src.endsWith(width<=700?'hall-hero-mobile.webp':'hall-hero.webp'));
     assert(await page.evaluate(()=>[...document.images].every(i=>i.complete&&i.naturalWidth>0)));
+    assert.equal(await page.locator('.legacy-medallion img').evaluate(i=>i.naturalWidth),256);
     const menu=page.getByRole('button',{name:'Open menu'});
     if(await menu.isVisible()){
       await menu.click();
@@ -67,7 +68,9 @@ try {
   assert.equal(sitemap.split('<loc>https://alphahusky.win/legacy/</loc>').length,2);
   const badge=await readFile('assets/legacy/heart-of-the-pack-badge.webp');
   assert.equal(createHash('sha256').update(badge).digest('hex'),'a602d419b565b698dfab0ce25a803d73f973563e798dcf5ac4ec1a6c77309495');
-  for(const [name,cap] of [['hall-hero.webp',160000],['hall-hero-mobile.webp',70000],['hall-social.jpg',180000]]){
+  const insignia=await readFile('assets/legacy/heart-of-the-pack-insignia.webp');
+  assert.equal(createHash('sha256').update(insignia).digest('hex'),'4d551cfd252c19578761de79cb3b77507edbc7fc11ffa41060d31b08cd267980');
+  for(const [name,cap] of [['heart-of-the-pack-insignia.webp',45000],['hall-hero.webp',160000],['hall-hero-mobile.webp',70000],['hall-social.jpg',180000]]){
     assert((await stat('assets/legacy/'+name)).size<=cap,'Asset exceeds budget: '+name);
   }
   console.log('PASS JS-free content, sitemap, canonical insignia hash, art budgets');
