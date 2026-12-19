@@ -14,10 +14,11 @@ navigation?.addEventListener('click', event => {
   }
 });
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape') {
+  if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
     navigation?.classList.remove('open');
-    menuButton?.setAttribute('aria-expanded', 'false');
-    menuButton?.focus();
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Open menu');
+    menuButton.focus();
   }
 });
 const copyButton = document.querySelector('[data-copy-mint]');
@@ -81,3 +82,20 @@ document.querySelectorAll('.site-footer nav').forEach(nav => {
   link.textContent = 'Android';
   nav.prepend(link);
 });
+
+// Hall of Legacy: surface the public editorial archive without rewriting historic pages.
+const ensureLegacyLink = nav => {
+  if (!nav || nav.querySelector('a[href="/legacy/"]')) return;
+  const link = document.createElement('a');
+  link.href = '/legacy/';
+  link.textContent = 'Hall of Legacy';
+  const before = nav.querySelector('a[href="/proof-of-building.html"]') || nav.querySelector('a[href="/history.html"]');
+  if (before) before.insertAdjacentElement('afterend', link);
+  else {
+    const action = nav.querySelector('.button');
+    if (action) nav.insertBefore(link, action);
+    else nav.appendChild(link);
+  }
+};
+ensureLegacyLink(document.querySelector('.site-nav'));
+document.querySelectorAll('.site-footer nav').forEach(ensureLegacyLink);

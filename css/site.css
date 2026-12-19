@@ -51,3 +51,15 @@
   .platform-actions-end {margin-inline:auto;}
   .platform-actions .button {padding:.6rem .45rem;font-size:.82rem;}
 }
+
+/* Public archive navigation: allow the full link set to fit without overflow. */
+.site-nav>a[aria-current="page"],.site-footer a[aria-current="page"]{color:var(--gold);text-decoration:underline;text-underline-offset:.3em}
+@media(min-width:1241px){.site-nav{gap:clamp(.5rem,1vw,1rem)}.site-nav>a:not(.button){font-size:.8rem;white-space:nowrap}.header-inner{gap:1.25rem}.site-nav .button{white-space:nowrap}}
+@media(max-width:1240px){
+  .menu-toggle{display:flex;flex-direction:column;gap:5px;justify-content:center;background:none;border:1px solid #657780;width:44px;height:44px;padding:10px;cursor:pointer}
+  .menu-toggle span{display:block;height:2px;width:100%;background:#eee}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0c141a;border-bottom:1px solid var(--line);padding:1rem;box-shadow:0 20px 30px #0009;max-height:calc(100dvh - 80px);overflow-y:auto}
+  .site-nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .site-nav>a:not(.button){font-size:1rem;padding:.7rem}
+  .site-nav .button{margin-top:.5rem}
+}
