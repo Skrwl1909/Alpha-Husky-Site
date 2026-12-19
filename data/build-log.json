@@ -1,7 +1,366 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-19",
   "entries": [
+    {
+      "id": "heart-2026-12-19",
+      "date": "2026-12-19",
+      "status": "verified",
+      "title": "Heart of the Pack — the first permanent community honor",
+      "summary": "Heart of the Pack now recognizes exceptional voluntary contributions with a permanent honorary title, frame, badge and the static Hearthkeeper skin. The recipient has a private Field Mailbox ceremony and a dedicated The Hearth share card. Only equipped cosmetics appear on supported named player surfaces; anonymous rivals and historical records remain protected. The release and the first grant were confirmed in production on 19 December. Recipient-side acceptance remains open, and no recipient identity is published here. Animation is a separate future presentation upgrade.",
+      "tags": [
+        "Pack Legacy",
+        "Identity",
+        "Community"
+      ],
+      "sources": [
+        {
+          "label": "#478 — FE: Heart of the Pack V2 static equipped cosmetics",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/478"
+        },
+        {
+          "label": "Backend #55 — BE: Heart of the Pack V2 static equipped cosmetics",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/55"
+        },
+        {
+          "label": "#475 — Heart of the Pack V1: private recognition UI",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/475"
+        },
+        {
+          "label": "Backend #54 — Heart of the Pack V1: private recognition, disabled by default",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/54"
+        },
+        {
+          "label": "#477 — The Hearth V1: private Share Studio card",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/477"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-19",
+      "date": "2026-12-19",
+      "status": "verified",
+      "title": "Player ID and profile navigation",
+      "summary": "The player’s own Field Record now includes a copyable support Player ID, separate from sign-in and recovery credentials. Profile navigation and caption layout were corrected, and a controlled operator tool supports auditable recognition grants. The owner confirmed the profile fixes on mobile. Google account protection and recovery remain in local testing, not part of this release.",
+      "tags": [
+        "Player Services",
+        "Profile",
+        "Mobile UX"
+      ],
+      "sources": [
+        {
+          "label": "#473 — Player ID V1: own-profile copy UI",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/473"
+        },
+        {
+          "label": "Backend #53 — Player ID & GM V1: private support identity, writes off",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/53"
+        },
+        {
+          "label": "#474 — Fix Field Record caption overlap",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/474"
+        },
+        {
+          "label": "#476 — Fix cross-platform Profile navigation and clarify Avatar Bonuses",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/476"
+        }
+      ]
+    },
+    {
+      "id": "identity-2026-12-18",
+      "date": "2026-12-18",
+      "status": "verified",
+      "title": "Frostbound Ring and unified player identity",
+      "summary": "The equipped character skin now supplies appropriate avatar and portrait variants on supported named identity surfaces. Pet Arena keeps the companion on the podium and the owner’s smaller avatar beside their name. Frostbound Ring brings new lobby, companion, opponent preview, result and history presentation, and companions face their opponents correctly. The owner accepted Identity and Frostbound on S26; anonymous Tactical rivals and historical replays retain their privacy and recorded appearance.",
+      "tags": [
+        "Pet Arena",
+        "Identity",
+        "Presentation"
+      ],
+      "sources": [
+        {
+          "label": "#471 — Unified Player Identity V1 — verified frontend release",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/471"
+        },
+        {
+          "label": "Backend #52 — Pet Arena: canonical identity projection V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/52"
+        },
+        {
+          "label": "#472 — Frostbound Ring V1: premium Pet Arena presentation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/472"
+        },
+        {
+          "label": "#469 — Pet Arena: face companions toward their opponent",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/469"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-18",
+      "date": "2026-12-18",
+      "status": "implemented",
+      "title": "Command Hub V4, combat presentation and ranked rivalry",
+      "summary": "Hub V4 offers direct routes to Pet Arena, Tactical Ops and the next objective, with mobile spacing and Recovery Wheel fixes. Shared Tactical Ops V3.1 adds clearer signature impacts and effects without changing combat rules; full physical-device acceptance was not established for that pass. Ranked Pet Arena now supports a defense-report-to-rematch flow and a per-pair limit of five ranked challenges per rolling 24 hours, ten-minute cooldown and a maximum four initiations by one participant. Practice remains separate.",
+      "tags": [
+        "Hub",
+        "Tactical Ops",
+        "Ranked Arena"
+      ],
+      "sources": [
+        {
+          "label": "#467 — Command Hub V4: premium tactical entry point",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/467"
+        },
+        {
+          "label": "#468 — Command Hub V4: S26 and Lucky Wheel micro polish",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/468"
+        },
+        {
+          "label": "#470 — Tactical Ops V3.1: Premium Signature Impact Pass",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/470"
+        },
+        {
+          "label": "#465 — Living World P0.1: defense report to rematch",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/465"
+        },
+        {
+          "label": "Backend #50 — Living World P0.1: reconcile Gateway and link defense reports",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/50"
+        },
+        {
+          "label": "#466 — Living World P0.2: rival availability and recheck",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/466"
+        },
+        {
+          "label": "Backend #51 — Living World P0.2: ranked pair policy (OFF by default)",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/51"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-17",
+      "date": "2026-12-17",
+      "status": "verified",
+      "title": "Pet Arena V2 — ranked challenges and Field Mailbox",
+      "summary": "Pet Arena V2 connects live and offline companion challenges to a unified ranking, named rival previews and existing replays. The Hall of Champions presents rankings and companion identities. Settled defense reports appear privately in Field Mailbox; the player can review outcomes and confirmed rewards. The owner accepted the production companion and defense-report flows. Seasonal ranking rewards are not yet released.",
+      "tags": [
+        "Pet Arena",
+        "Living World",
+        "Field Mailbox"
+      ],
+      "sources": [
+        {
+          "label": "#459 — Unified Persistent Pet Arena V2 — capability-gated frontend",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/459"
+        },
+        {
+          "label": "#462 — Pet Arena V2 — unified Frostbound Hall and ranked eligibility",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/462"
+        },
+        {
+          "label": "#464 — Field Mailbox: ranked companion defense reports",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/464"
+        },
+        {
+          "label": "Backend #49 — Reconcile backend source with accepted Pet Arena V2 RC1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/49"
+        },
+        {
+          "label": "#463 — Restore the approved base Icy Wolf portrait",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/463"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-16",
+      "date": "2026-12-16",
+      "status": "implemented",
+      "title": "Offline companion practice and Recovery Wheel presentation",
+      "summary": "Gated offline practice source paths and explicit availability checks merged, along with support for canonical Fracture companion forms and the Recovery Wheel presentation. This source milestone does not independently establish public activation or device acceptance for each feature.",
+      "tags": [
+        "Pet Arena",
+        "Practice",
+        "Recovery Wheel"
+      ],
+      "sources": [
+        {
+          "label": "#457 — P2: gated Offline Practice in the existing Pet Arena",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/457"
+        },
+        {
+          "label": "Backend #45 — Offline Pet Arena P2: opt-in unranked authority, default OFF",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/45"
+        },
+        {
+          "label": "Backend #47 — Offline Pet Arena: admit canonical Fracture companions",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/47"
+        },
+        {
+          "label": "#456 — Recovery Wheel RC3 · frontend presentation and runtime assets",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/456"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-15",
+      "date": "2026-12-15",
+      "status": "implemented",
+      "title": "Campaign Replay, confirmed mastery and combat presentation",
+      "summary": "Campaign Replay guide changes expose account-specific eligible equipment and shard paths. The source record also includes confirmed Tactical Mastery badges, Special Ops connections, Burned Archive unlocks and Astra Tactical Ops art. These are source milestones; no universal reward or device certification is implied.",
+      "tags": [
+        "Campaign",
+        "Mastery",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#449 — Display actual eligible equipment from the authenticated Campaign Replay guide",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/449"
+        },
+        {
+          "label": "Backend #44 — Campaign Replay: project only valid occupied equipment slots",
+          "url": "https://github.com/Skrwl1909/alpha-husky-backend/pull/44"
+        },
+        {
+          "label": "#445 — Permanent Mastery V1: acquire Tactical badges from confirmed results",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/445"
+        },
+        {
+          "label": "#452 — Burned Archive: show permanent honors and confirmed unlocks",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/452"
+        },
+        {
+          "label": "#446 — Ship accepted Astra V1 Tactical Ops presentation",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/446"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-14",
+      "date": "2026-12-14",
+      "status": "implemented",
+      "title": "Character Factory and Tactical Ops motion",
+      "summary": "Standard-mode Alpha Character Factory, planted stride, confirmed reactions and authored left-facing poses merged, along with Tactical Gameplay Director choices and training rematch work. This is the source record; advanced motion for individual skins and device coverage remain separate.",
+      "tags": [
+        "Character Factory",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#439 — Character Factory V1: Standard live Alpha",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/439"
+        },
+        {
+          "label": "#437 — Premium Tactical Gameplay V1: planted stride and confirmed reactions",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/437"
+        },
+        {
+          "label": "#440 — Tactical Gameplay Director V1: battlefield choices, rematch and ally poses",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/440"
+        },
+        {
+          "label": "#442 — Tactical Ops: authored left CNC/Shadow and stable ACTIVE marker",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/442"
+        },
+        {
+          "label": "#443 — Silent Route replay return and verified Character Factory clips",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/443"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-13",
+      "date": "2026-12-13",
+      "status": "implemented",
+      "title": "Living Sky and combat contact",
+      "summary": "World Map V3 Living Sky/Lunar Intel and Tactical Ops visual evolution and confirmed contact work merged. Lunar visuals and information are distinct from a seasonal competitive reward system.",
+      "tags": [
+        "World Map",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#428 — World Map V3 · Living Sky and Lunar Intel",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/428"
+        },
+        {
+          "label": "#430 — Living Combat V1: confirmed Tactical Ops contact and motion",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/430"
+        },
+        {
+          "label": "#431 — Tactical Ops Premium Visual Evolution V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/431"
+        },
+        {
+          "label": "#429 — Player Experience Closure V1",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/429"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-12",
+      "date": "2026-12-12",
+      "status": "implemented",
+      "title": "Living missions and Arena discovery",
+      "summary": "Living mission encounter and signal content, Arena discovery and engagement, and Tactical Arena mobile formation/impact updates merged. This records implementation rather than claiming a full cross-device certification.",
+      "tags": [
+        "Living Missions",
+        "Arena",
+        "Tactical Ops"
+      ],
+      "sources": [
+        {
+          "label": "#422 — Living Mission Encounters V1 · Old Guard Resistance",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/422"
+        },
+        {
+          "label": "#426 — Living Missions · Lost Pack Signal, Signal Echo Trace and Buried Supply Signal",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/426"
+        },
+        {
+          "label": "#425 — Arena Discovery P0: find, train and join from Hub",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/425"
+        },
+        {
+          "label": "#423 — Tactical Arena Combat Presence V2 · mobile formations and confirmed impacts",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/423"
+        },
+        {
+          "label": "#427 — Arena engagement and confirmed own-ticket status",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/427"
+        }
+      ]
+    },
+    {
+      "id": "merged-2026-12-11",
+      "date": "2026-12-11",
+      "status": "implemented",
+      "title": "World Map expansion and visual release candidates",
+      "summary": "World Map V3 Expanded Frontier and consolidated landscape source changes merged alongside visual candidates for Frostbound and Tactical VFX. The source record is not an Endless Frontier gameplay launch or a claim that every candidate went live.",
+      "tags": [
+        "World Map",
+        "Visuals"
+      ],
+      "sources": [
+        {
+          "label": "#413 — World Map V3: Expanded Frontier overview",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/413"
+        },
+        {
+          "label": "#420 — Unified Continuous World: consolidated landscapes including Locked Horizons",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/420"
+        },
+        {
+          "label": "#415 — Frostbound #403 · current-main release candidate",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/415"
+        },
+        {
+          "label": "#414 — Tactical VFX #411 · current-main release candidate",
+          "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/414"
+        }
+      ]
+    },
     {
       "id": "merged-2026-12-10",
       "date": "2026-12-10",
