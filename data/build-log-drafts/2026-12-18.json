@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "collected_at": "2026-12-19T14:06:51.927Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 465,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/465",
+      "merged_at": "2026-12-18T10:29:31Z",
+      "merge_sha": "bdbc7feb7deab6347318dd7c5d7be40db7fdbe2a",
+      "title": "Living World P0.1: defense report to rematch [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 466,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/466",
+      "merged_at": "2026-12-18T10:43:04Z",
+      "merge_sha": "b08231c9b466bb4c5e399ed08e10e73d9da573b1",
+      "title": "Living World P0.2: rival availability and recheck [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 467,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/467",
+      "merged_at": "2026-12-18T12:32:44Z",
+      "merge_sha": "741faa250a029ae1356cf7f6ba639ddf087a2b06",
+      "title": "Command Hub V4: premium tactical entry point [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 468,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/468",
+      "merged_at": "2026-12-18T13:00:08Z",
+      "merge_sha": "15cec4769d28a94494b03392b078f66afd047664",
+      "title": "Command Hub V4: S26 and Lucky Wheel micro polish [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 469,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/469",
+      "merged_at": "2026-12-18T13:07:52Z",
+      "merge_sha": "78716b945276585b4a285503d45855f4a9b003ae",
+      "title": "Pet Arena: face companions toward their opponent [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 470,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/470",
+      "merged_at": "2026-12-18T14:06:33Z",
+      "merge_sha": "5328957fde633fbf224a05640a256143376e9108",
+      "title": "Tactical Ops V3.1: Premium Signature Impact Pass [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 471,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/471",
+      "merged_at": "2026-12-18T22:20:15Z",
+      "merge_sha": "4020dd888a93997b86dad83ab9442b8b9e712249",
+      "title": "Unified Player Identity V1 — verified frontend release [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 472,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/472",
+      "merged_at": "2026-12-18T23:17:05Z",
+      "merge_sha": "abd56e676997718dbf89f79b18435a19fb18842d",
+      "title": "Frostbound Ring V1: premium Pet Arena presentation [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
