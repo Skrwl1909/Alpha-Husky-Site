@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "collected_at": "2026-12-20T14:30:18.879Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 473,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/473",
+      "merged_at": "2026-12-19T08:50:32Z",
+      "merge_sha": "fbf94449807e29ddf240fd744e58555bfae6b875",
+      "title": "Player ID V1: own-profile copy UI [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 474,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/474",
+      "merged_at": "2026-12-19T10:12:42Z",
+      "merge_sha": "2494a588cba5ad78413c5ea2612c74c90b27fd9c",
+      "title": "Fix Field Record caption overlap [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 475,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/475",
+      "merged_at": "2026-12-19T10:32:09Z",
+      "merge_sha": "d0f73c21af7cb1992755299d6736576d7e39dab7",
+      "title": "Heart of the Pack V1: private recognition UI [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 476,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/476",
+      "merged_at": "2026-12-19T11:12:51Z",
+      "merge_sha": "8d4ac09f02f1d0f55e5621fed99a43a3b62dec8f",
+      "title": "Fix cross-platform Profile navigation and clarify Avatar Bonuses [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 477,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/477",
+      "merged_at": "2026-12-19T11:47:00Z",
+      "merge_sha": "03deac238a2ee05255afd86a8e9d01347a9300ac",
+      "title": "The Hearth V1: private Share Studio card [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 478,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/478",
+      "merged_at": "2026-12-19T13:08:42Z",
+      "merge_sha": "9a75d314272755b56d88575d5969bf0cc32213d0",
+      "title": "FE: Heart of the Pack V2 static equipped cosmetics [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
