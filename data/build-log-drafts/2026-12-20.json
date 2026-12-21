@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "collected_at": "2026-12-21T17:53:07.351Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 479,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/479",
+      "merged_at": "2026-12-20T11:21:59Z",
+      "merge_sha": "3a6bf6195ae0ddace32554925d02f56892ed68c5",
+      "title": "FE: Player Experience clarity — Tactical Ops, Hub, Pet Arena and Adoption [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 480,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/480",
+      "merged_at": "2026-12-20T14:38:04Z",
+      "merge_sha": "553ca94bd0d9f2c1b4f1f48f9ff79b268f83b836",
+      "title": "Restore World Map location entry and stabilize tactical navigation [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 481,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/481",
+      "merged_at": "2026-12-20T18:29:50Z",
+      "merge_sha": "a820d5ec4e1b9f0e25ffe33e3f1d372d691061c9",
+      "title": "Relay Frontier V1: three-stage Action RPG expedition [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 482,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/482",
+      "merged_at": "2026-12-20T19:17:35Z",
+      "merge_sha": "0f9bd226c30e4afc42f85b55c893dc1e0e3cf708",
+      "title": "First Impression & Runtime Consolidation V1 [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 483,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/483",
+      "merged_at": "2026-12-20T19:50:25Z",
+      "merge_sha": "ea6da1bcd1b42d4e7201ba39ea84015908ea612d",
+      "title": "Relay Frontier: Combat Feel V1 with Lite and Full [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 484,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/484",
+      "merged_at": "2026-12-20T19:53:02Z",
+      "merge_sha": "ff81dc47d7227f6cd3a7cb767f6f586ef023f6ce",
+      "title": "Allow explicit Full on Telegram mobile [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 485,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/485",
+      "merged_at": "2026-12-20T23:01:01Z",
+      "merge_sha": "d26c47f55190b44398bf38022474dd2cd75304f9",
+      "title": "Relay Frontier Veteran: tactical wave presets [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 486,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/486",
+      "merged_at": "2026-12-20T23:56:53Z",
+      "merge_sha": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "title": "Clarify faction choice and private reward discovery [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
