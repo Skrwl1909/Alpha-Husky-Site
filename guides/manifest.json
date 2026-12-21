@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "2026-12-21.1",
+  "version": "2026-12-21.2",
   "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
   "guide_count": 25,
   "guides": [
@@ -209,7 +209,8 @@
       ],
       "steps": [
         "Tap Map on the bottom bar.",
-        "Tap a region to see its landmarks."
+        "Tap a region to see its landmarks.",
+        "Open Frontier Intel. When Relay Recovery is in the Field Ops rotation, select Review War Table. After a confirmed recovery that changes your pressure, return to Frontier Intel to see the result."
       ],
       "url": "https://alphahusky.win/guides/world-map",
       "image_url": "https://alphahusky.win/guides/images/world-map.webp",
@@ -217,7 +218,7 @@
       "image_height": 2151,
       "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
       "verified_on": "2026-12-21",
-      "answer": "Tap Map on the bottom bar, then select a region to see its landmarks.",
+      "answer": "Open Map → Frontier Intel. When Relay Recovery is in your Field Ops rotation, select Review War Table. Your last confirmed regional recovery can show a personal pressure change, not a change in territory control.",
       "image_sha256": "c1334b65a089fdf9251ba0ca7bbac87be2e5a04aaeb08372ee687b8ac710fb94",
       "image_alt": "Alpha Husky: Explore the World Map tutorial shown in the game interface"
     },
