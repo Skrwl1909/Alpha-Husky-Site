@@ -1,0 +1,926 @@
+{
+  "schema_version": 1,
+  "version": "2026-12-21.1",
+  "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+  "guide_count": 25,
+  "guides": [
+    {
+      "id": "first-steps",
+      "title": "Start playing in your browser",
+      "category": "Getting Started",
+      "description": "New to Alpha Husky? Start with a browser guest. No wallet needed.",
+      "keywords": [
+        "first",
+        "steps"
+      ],
+      "route": [
+        "Browser",
+        "Play as Guest",
+        "Save recovery code",
+        "Callsign"
+      ],
+      "aliases": [
+        "browser guest",
+        "play as guest",
+        "start playing",
+        "first steps",
+        "new player"
+      ],
+      "steps": [
+        "Open the game and tap Play as Guest.",
+        "Save your recovery code somewhere private before you continue.",
+        "Choose a callsign when the game asks."
+      ],
+      "url": "https://alphahusky.win/guides/first-steps",
+      "image_url": "https://alphahusky.win/guides/images/first-steps.webp",
+      "image_width": 864,
+      "image_height": 2320,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "In your browser, tap Play as Guest. Save your recovery code privately, then choose a callsign. No wallet is required.",
+      "image_sha256": "82685b70c889c956153578698b8552a84680d092f5e1707db47bc1b38f4b2950",
+      "image_alt": "Alpha Husky: Start playing in your browser tutorial shown in the game interface"
+    },
+    {
+      "id": "choose-your-faction",
+      "title": "Choose a faction",
+      "category": "Getting Started",
+      "description": "Compare all four factions before you pledge. Switching has a cooldown.",
+      "keywords": [
+        "choose",
+        "your",
+        "faction"
+      ],
+      "route": [
+        "Choose Your Faction",
+        "Faction preview",
+        "Hold to Join"
+      ],
+      "aliases": [
+        "faction",
+        "choose faction",
+        "join faction",
+        "faction choice",
+        "rogue byte",
+        "inner howl",
+        "echo wardens",
+        "pack burners",
+        "allegiance"
+      ],
+      "steps": [
+        "Tap a faction emblem to preview its beliefs.",
+        "Hold to Join only when you’ve made your choice.",
+        "Your choice sets your allegiance and opens its HQ. It isn’t a combat class."
+      ],
+      "url": "https://alphahusky.win/guides/choose-your-faction",
+      "image_url": "https://alphahusky.win/guides/images/choose-your-faction.webp",
+      "image_width": 864,
+      "image_height": 2341,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "On Choose Your Faction, tap an emblem to preview its beliefs. Hold to Join only when you’ve decided. Your choice opens that faction’s HQ; it isn’t a combat class.",
+      "image_sha256": "b64b7c4730b49737d0584588bcdfeed497709159fb0bddf9f8ea09f85e6ed644",
+      "image_alt": "Alpha Husky: Choose a faction tutorial shown in the game interface"
+    },
+    {
+      "id": "command-hub",
+      "title": "Find your way around the Hub",
+      "category": "Getting Started",
+      "description": "The Hub puts key activities and your next objective in one place.",
+      "keywords": [
+        "command",
+        "hub"
+      ],
+      "route": [
+        "Hub",
+        "Command Hub"
+      ],
+      "aliases": [
+        "command hub",
+        "hub",
+        "main menu",
+        "next objective"
+      ],
+      "steps": [
+        "From Hub, pick an activity. Pet Arena is for companion duels.",
+        "Tap Mailbox to find private updates."
+      ],
+      "url": "https://alphahusky.win/guides/command-hub",
+      "image_url": "https://alphahusky.win/guides/images/command-hub.webp",
+      "image_width": 864,
+      "image_height": 2262,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub from the bottom bar to find your next objective and gameplay shortcuts.",
+      "image_sha256": "e2e1fb6611a960652f05ff971b67811f2a68ec52893aaba68d6eef69b0a00a25",
+      "image_alt": "Alpha Husky: Find your way around the Hub tutorial shown in the game interface"
+    },
+    {
+      "id": "daily-activities",
+      "title": "Find something to do today",
+      "category": "Getting Started",
+      "description": "Looking for a goal today? Check Daily Pack Duties on your Quest Board.",
+      "keywords": [
+        "daily",
+        "activities"
+      ],
+      "route": [
+        "Hub",
+        "Quest Board",
+        "Daily Pack Duties"
+      ],
+      "aliases": [
+        "daily tasks",
+        "daily activities",
+        "daily quests",
+        "daily pack duties"
+      ],
+      "steps": [
+        "In Quest Board, tap Daily Pack Duties.",
+        "Open an objective to check what it asks and what it offers."
+      ],
+      "url": "https://alphahusky.win/guides/daily-activities",
+      "image_url": "https://alphahusky.win/guides/images/daily-activities.webp",
+      "image_width": 864,
+      "image_height": 2262,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Quest Board → Daily Pack Duties for today’s objectives.",
+      "image_sha256": "bd18e7456c5df1542d4fb054506f108e3ba058fd970b4896e1b6257e3c162762",
+      "image_alt": "Alpha Husky: Find something to do today tutorial shown in the game interface"
+    },
+    {
+      "id": "first-rewards",
+      "title": "Equip your first reward",
+      "category": "Getting Started",
+      "description": "Finish First Signal to recover Rustfang Fangs. Inspect them before equipping.",
+      "keywords": [
+        "first",
+        "rewards"
+      ],
+      "route": [
+        "First Signal",
+        "Recover Equipment",
+        "Equip Rustfang",
+        "Equip Selected"
+      ],
+      "aliases": [
+        "rustfang fangs",
+        "first reward",
+        "first signal reward",
+        "recover equipment",
+        "equip rustfang"
+      ],
+      "steps": [
+        "After Recover Equipment, tap Equip Rustfang.",
+        "Check the comparison, then tap Equip Selected if you want to wear it."
+      ],
+      "url": "https://alphahusky.win/guides/first-rewards",
+      "image_url": "https://alphahusky.win/guides/images/first-rewards.webp",
+      "image_width": 864,
+      "image_height": 2239,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "After Recover Equipment in First Signal, tap Equip Rustfang. Check the comparison, then tap Equip Selected if you want to wear it.",
+      "image_sha256": "92805e86fc3a98a503662c841f46f27d99413fc79189f1ab85323d2123ad216d",
+      "image_alt": "Alpha Husky: Equip your first reward tutorial shown in the game interface"
+    },
+    {
+      "id": "world-map",
+      "title": "Explore the World Map",
+      "category": "Combat & Exploration",
+      "description": "Start with a region, then pick a point of interest.",
+      "keywords": [
+        "world",
+        "map"
+      ],
+      "route": [
+        "Map",
+        "The Frontier",
+        "Citadel"
+      ],
+      "aliases": [
+        "world map",
+        "war map",
+        "map",
+        "citadel",
+        "regions",
+        "explore map"
+      ],
+      "steps": [
+        "Tap Map on the bottom bar.",
+        "Tap a region to see its landmarks."
+      ],
+      "url": "https://alphahusky.win/guides/world-map",
+      "image_url": "https://alphahusky.win/guides/images/world-map.webp",
+      "image_width": 864,
+      "image_height": 2151,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Tap Map on the bottom bar, then select a region to see its landmarks.",
+      "image_sha256": "c1334b65a089fdf9251ba0ca7bbac87be2e5a04aaeb08372ee687b8ac710fb94",
+      "image_alt": "Alpha Husky: Explore the World Map tutorial shown in the game interface"
+    },
+    {
+      "id": "tactical-ops",
+      "title": "Deploy your squad",
+      "category": "Combat & Exploration",
+      "description": "Turn-based combat starts with the mission objective.",
+      "keywords": [
+        "tactical",
+        "ops"
+      ],
+      "route": [
+        "Tactical",
+        "Mission Brief",
+        "Deploy Squad"
+      ],
+      "aliases": [
+        "tactical ops",
+        "war table",
+        "turn based combat",
+        "deploy squad",
+        "tactical missions"
+      ],
+      "steps": [
+        "Read the win condition in Mission.",
+        "Tap Deploy Squad when you are ready."
+      ],
+      "url": "https://alphahusky.win/guides/tactical-ops",
+      "image_url": "https://alphahusky.win/guides/images/tactical-ops.webp",
+      "image_width": 864,
+      "image_height": 2151,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Tactical Ops from the Hub. Read the win condition in Mission Brief, then tap Deploy Squad when ready.",
+      "image_sha256": "985ccefcd1d860a40cae72cb59ad349e06b70b0823c004d076fb51e375f2489b",
+      "image_alt": "Alpha Husky: Deploy your squad tutorial shown in the game interface"
+    },
+    {
+      "id": "relay-frontier",
+      "title": "Move and strike",
+      "category": "Combat & Exploration",
+      "description": "Relay Frontier is real-time. Move with your left thumb and attack with your right.",
+      "keywords": [
+        "relay",
+        "frontier"
+      ],
+      "route": [
+        "Hub",
+        "Relay Frontier",
+        "Start expedition",
+        "Carrier Outpost"
+      ],
+      "aliases": [
+        "relay frontier",
+        "action rpg",
+        "carrier outpost",
+        "expedition",
+        "real time combat"
+      ],
+      "steps": [
+        "Drag the left stick to move.",
+        "Tap Strike, Rend or Howl to attack."
+      ],
+      "url": "https://alphahusky.win/guides/relay-frontier",
+      "image_url": "https://alphahusky.win/guides/images/relay-frontier.webp",
+      "image_width": 864,
+      "image_height": 2151,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Relay Frontier and start an expedition. Use the left stick to move, and Strike, Rend or Howl to attack.",
+      "image_sha256": "da4ee1012ea7aefc70bf8992ac77469062f7ffabd3090a63c2830b0fc84955e8",
+      "image_alt": "Alpha Husky: Move and strike tutorial shown in the game interface"
+    },
+    {
+      "id": "pet-arena",
+      "title": "Find a companion opponent",
+      "category": "Combat & Exploration",
+      "description": "Choose the companion you want in the Frostbound Ring and check your options before fighting.",
+      "keywords": [
+        "pet",
+        "arena"
+      ],
+      "route": [
+        "Hub",
+        "Pet Arena",
+        "Battle",
+        "Find opponent"
+      ],
+      "aliases": [
+        "pet arena",
+        "frostbound ring",
+        "companion duel",
+        "companion battle",
+        "find opponent"
+      ],
+      "steps": [
+        "Check your equipped companion.",
+        "Tap Find opponent to see your options."
+      ],
+      "url": "https://alphahusky.win/guides/pet-arena",
+      "image_url": "https://alphahusky.win/guides/images/pet-arena.webp",
+      "image_width": 864,
+      "image_height": 2218,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Pet Arena. Check which companion is equipped, then tap Find opponent to see your options.",
+      "image_sha256": "e8286afcda147251fd10072de1fc18afb89b286fdcf415f37579cef802717412",
+      "image_alt": "Alpha Husky: Find a companion opponent tutorial shown in the game interface"
+    },
+    {
+      "id": "blood-moon-tower",
+      "title": "Find Blood-Moon Tower",
+      "category": "Combat & Exploration",
+      "description": "Check the Tower’s current phase and available encounters.",
+      "keywords": [
+        "blood",
+        "moon",
+        "tower"
+      ],
+      "route": [
+        "Map",
+        "Iron March",
+        "Blood-Moon Tower",
+        "Enter"
+      ],
+      "aliases": [
+        "blood moon tower",
+        "blood-moon tower",
+        "moon tower",
+        "iron march tower"
+      ],
+      "steps": [
+        "In Iron March, tap the red Blood-Moon Tower marker.",
+        "Tap Enter to check the Tower."
+      ],
+      "url": "https://alphahusky.win/guides/blood-moon-tower",
+      "image_url": "https://alphahusky.win/guides/images/blood-moon-tower.webp",
+      "image_width": 864,
+      "image_height": 2195,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "On the World Map, open Iron March and tap the red Blood-Moon Tower marker. Tap Enter to check the Tower.",
+      "image_sha256": "a17b3f21890e97b46885d09b1b6f28b8665851be7ccb919ca4ff1b3a04b42c6b",
+      "image_alt": "Alpha Husky: Find Blood-Moon Tower tutorial shown in the game interface"
+    },
+    {
+      "id": "inventory-and-equipment",
+      "title": "Inspect your gear",
+      "category": "Progression & Equipment",
+      "description": "The Gear tab shows what’s in your bag, not just what you’re wearing.",
+      "keywords": [
+        "inventory",
+        "and",
+        "equipment"
+      ],
+      "route": [
+        "Hub",
+        "Inventory",
+        "Gear",
+        "Item details"
+      ],
+      "aliases": [
+        "inventory",
+        "equipment",
+        "gear",
+        "equip item",
+        "gear archive"
+      ],
+      "steps": [
+        "Open Inventory and tap Gear.",
+        "Tap an item to inspect it. Check the stats before you equip it."
+      ],
+      "url": "https://alphahusky.win/guides/inventory-and-equipment",
+      "image_url": "https://alphahusky.win/guides/images/inventory-and-equipment.webp",
+      "image_width": 864,
+      "image_height": 2195,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Inventory → Gear, then tap an item to inspect it before equipping it.",
+      "image_sha256": "82026cbca0cc54d32fc3c4f2827df75faa7b6ca8c7db242d903ecdd961287930",
+      "image_alt": "Alpha Husky: Inspect your gear tutorial shown in the game interface"
+    },
+    {
+      "id": "forge-and-upgrades",
+      "title": "Preview a gear upgrade",
+      "category": "Progression & Equipment",
+      "description": "See what the upgrade changes and what it costs before spending.",
+      "keywords": [
+        "forge",
+        "and",
+        "upgrades"
+      ],
+      "route": [
+        "Hub",
+        "Forge",
+        "Upgrade"
+      ],
+      "aliases": [
+        "forge",
+        "upgrade gear",
+        "upgrade equipment",
+        "upgrade item",
+        "forgotten tokens vault"
+      ],
+      "steps": [
+        "In Forge, select an equipped piece.",
+        "Check the stat change and the upgrade cost.",
+        "Tap Upgrade only if you want to spend the resources shown."
+      ],
+      "url": "https://alphahusky.win/guides/forge-and-upgrades",
+      "image_url": "https://alphahusky.win/guides/images/forge-and-upgrades.webp",
+      "image_width": 864,
+      "image_height": 2297,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Forge. Pick equipped gear to review the stat change and cost before you tap Upgrade.",
+      "image_sha256": "f4b6f64063aee98d56a030a3d2fbbdef15ebf577b6bd0111834587bbc3f33ebe",
+      "image_alt": "Alpha Husky: Preview a gear upgrade tutorial shown in the game interface"
+    },
+    {
+      "id": "companion-acquisition",
+      "title": "Find a companion to adopt",
+      "category": "Progression & Equipment",
+      "description": "Compare companion roles, currencies and requirements before choosing.",
+      "keywords": [
+        "companion",
+        "acquisition"
+      ],
+      "route": [
+        "Hub",
+        "Adopt Center",
+        "Companion details"
+      ],
+      "aliases": [
+        "adopt center",
+        "adoption center",
+        "adopt a companion",
+        "adopt companion",
+        "adopt a pet",
+        "buy pet",
+        "companion adoption"
+      ],
+      "steps": [
+        "In Adopt Center, tap a companion to open its details.",
+        "Check its archetype, price and requirements before you adopt."
+      ],
+      "url": "https://alphahusky.win/guides/companion-acquisition",
+      "image_url": "https://alphahusky.win/guides/images/companion-acquisition.webp",
+      "image_width": 864,
+      "image_height": 2306,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Adopt Center. Tap a companion to see its price, archetype and adoption requirements.",
+      "image_sha256": "576378f552311acb56995a620cb16142f0c684f75fef20d552b8e002eddbfd08",
+      "image_alt": "Alpha Husky: Find a companion to adopt tutorial shown in the game interface"
+    },
+    {
+      "id": "companion-management",
+      "title": "Manage your companion",
+      "category": "Progression & Equipment",
+      "description": "Your Companion Den shows the active companion and its Arena passives.",
+      "keywords": [
+        "companion",
+        "management"
+      ],
+      "route": [
+        "Hub",
+        "Pets",
+        "Companion Den",
+        "Arena passives"
+      ],
+      "aliases": [
+        "companion den",
+        "my pets",
+        "manage companion",
+        "active companion",
+        "arena passives"
+      ],
+      "steps": [
+        "Open Pets from the Hub to find your Companion Den.",
+        "Check which companion is active at the top.",
+        "Tap Arena passives to review its Arena abilities."
+      ],
+      "url": "https://alphahusky.win/guides/companion-management",
+      "image_url": "https://alphahusky.win/guides/images/companion-management.webp",
+      "image_width": 864,
+      "image_height": 2408,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Pets to find your Companion Den. Check the active companion at the top or tap Arena passives to review its abilities.",
+      "image_sha256": "f4248ad002f0f8a2b026c7bad58fb2981e817ba2b811ee87050131b36d2aa365",
+      "image_alt": "Alpha Husky: Manage your companion tutorial shown in the game interface"
+    },
+    {
+      "id": "quests-and-rewards",
+      "title": "Claim completed quests",
+      "category": "Progression & Equipment",
+      "description": "Finished a quest? Check Ready on the Quest Board to collect it.",
+      "keywords": [
+        "quests",
+        "and",
+        "rewards"
+      ],
+      "route": [
+        "Hub",
+        "Quest Board",
+        "Ready",
+        "Claim"
+      ],
+      "aliases": [
+        "quest board",
+        "quest rewards",
+        "claim quest reward",
+        "completed quests",
+        "claim all"
+      ],
+      "steps": [
+        "In Quest Board, tap Ready to see completed quests.",
+        "Tap Claim All to collect the ready rewards, or use Claim on one quest."
+      ],
+      "url": "https://alphahusky.win/guides/quests-and-rewards",
+      "image_url": "https://alphahusky.win/guides/images/quests-and-rewards.webp",
+      "image_width": 864,
+      "image_height": 2239,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Quest Board → Ready. Tap Claim next to a completed quest, or Claim All for all ready rewards.",
+      "image_sha256": "b4889b80403545007642e4cd163b8f6ac53a4136c9961bee5bbb147e06256a55",
+      "image_alt": "Alpha Husky: Claim completed quests tutorial shown in the game interface"
+    },
+    {
+      "id": "field-mailbox",
+      "title": "Field Mailbox",
+      "category": "Identity & Social",
+      "description": "Find unread messages and return to the Hub.",
+      "keywords": [
+        "field",
+        "mailbox"
+      ],
+      "route": [
+        "Hub",
+        "Mailbox"
+      ],
+      "aliases": [
+        "mailbox",
+        "mail box",
+        "field mailbox",
+        "inbox",
+        "messages",
+        "private messages",
+        "defense report"
+      ],
+      "steps": [
+        "Open Hub from the bottom bar.",
+        "Tap Mailbox to see your messages and defense reports."
+      ],
+      "url": "https://alphahusky.win/guides/field-mailbox",
+      "image_url": "https://alphahusky.win/guides/images/field-mailbox.webp",
+      "image_width": 864,
+      "image_height": 2195,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "You’ll find your messages and defense reports under Hub → Mailbox.",
+      "image_sha256": "655ed28b02540f0dc77435056172140230226eda92fe880ce50261ae4cf0114a",
+      "image_alt": "Alpha Husky: Field Mailbox tutorial shown in the game interface"
+    },
+    {
+      "id": "special-rewards",
+      "title": "Receiving Special Rewards",
+      "category": "Identity & Social",
+      "description": "Find your recognition message and the cosmetics already awarded to you.",
+      "keywords": [
+        "special",
+        "rewards"
+      ],
+      "route": [
+        "Hub",
+        "Mailbox",
+        "Open recognition",
+        "Open Skins"
+      ],
+      "aliases": [
+        "heart of the pack",
+        "pack recognition",
+        "special rewards",
+        "award message",
+        "honorary reward"
+      ],
+      "steps": [
+        "Open your recognition in Field Mailbox.",
+        "Tap Open Skins to find the honorary skin if you received one.",
+        "Switch on any honorary cosmetics you want to display. Tap Acknowledge when ready."
+      ],
+      "url": "https://alphahusky.win/guides/special-rewards",
+      "image_url": "https://alphahusky.win/guides/images/special-rewards.webp",
+      "image_width": 864,
+      "image_height": 2408,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "If you received recognition, open the message in Hub → Mailbox. If the award includes a skin, tap Open Skins to find it.",
+      "image_sha256": "54581ad96ec8da76851c94243b4d1cc28d3f79dc54d5ba7f0df006c286b3f192",
+      "image_alt": "Alpha Husky: Receiving Special Rewards tutorial shown in the game interface"
+    },
+    {
+      "id": "player-identity",
+      "title": "Player Identity",
+      "category": "Identity & Social",
+      "description": "Find your profile and see how your equipped skin appears.",
+      "keywords": [
+        "player",
+        "identity"
+      ],
+      "route": [
+        "Hub",
+        "Profile",
+        "Skins"
+      ],
+      "aliases": [
+        "player identity",
+        "field record",
+        "character profile",
+        "your profile"
+      ],
+      "steps": [
+        "Tap Profile in the Hub. It opens your Field Record.",
+        "Your equipped skin is used for your player identity.",
+        "Tap Skins to change your look."
+      ],
+      "url": "https://alphahusky.win/guides/player-identity",
+      "image_url": "https://alphahusky.win/guides/images/player-identity.webp",
+      "image_width": 864,
+      "image_height": 2297,
+      "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Profile to see your Field Record and how your equipped skin appears.",
+      "image_sha256": "d23a368a5f3563ff4f5c5c65020295adec727c90bbcec326e4a659a45e664de7",
+      "image_alt": "Alpha Husky: Player Identity tutorial shown in the game interface"
+    },
+    {
+      "id": "skins-titles-frames",
+      "title": "Skins, Titles & Frames",
+      "category": "Identity & Social",
+      "description": "Find the appearance controls for cosmetics you own.",
+      "keywords": [
+        "skins",
+        "titles",
+        "frames"
+      ],
+      "route": [
+        "Hub",
+        "Profile",
+        "Skins"
+      ],
+      "aliases": [
+        "skin",
+        "skins",
+        "change skin",
+        "skin change",
+        "outfit",
+        "cosmetics",
+        "titles",
+        "avatar frames",
+        "equip skin"
+      ],
+      "steps": [
+        "From Hub, open Profile and tap Skins.",
+        "Tap an owned skin to preview it.",
+        "Tap Equip to wear it.",
+        "For Pack titles and frames, use the display switches in your recognition message."
+      ],
+      "url": "https://alphahusky.win/guides/skins-titles-frames",
+      "image_url": "https://alphahusky.win/guides/images/skins-titles-frames.webp",
+      "image_width": 864,
+      "image_height": 2355,
+      "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Profile → Skins. Tap an owned skin to preview it, then Equip if you want to wear it.",
+      "image_sha256": "5873d64d36b1797f741214d9a9f6f2ca87d357f520cf508fe00b261504ba2953",
+      "image_alt": "Alpha Husky: Skins, Titles & Frames tutorial shown in the game interface"
+    },
+    {
+      "id": "player-id",
+      "title": "Player ID",
+      "category": "Identity & Social",
+      "description": "Find and copy your shareable Player ID.",
+      "keywords": [
+        "player",
+        "id"
+      ],
+      "route": [
+        "Hub",
+        "Profile",
+        "Player ID",
+        "Copy ID"
+      ],
+      "aliases": [
+        "player id",
+        "playerid",
+        "copy id",
+        "support id",
+        "account id"
+      ],
+      "steps": [
+        "Open Profile and find Player ID.",
+        "Tap Copy ID when support asks for it. Never share a sign-in or recovery code."
+      ],
+      "url": "https://alphahusky.win/guides/player-id",
+      "image_url": "https://alphahusky.win/guides/images/player-id.webp",
+      "image_width": 864,
+      "image_height": 2195,
+      "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Profile and scroll to Player ID. Tap Copy ID. It’s not a sign-in or recovery code.",
+      "image_sha256": "ffeff8b3954608e7ef5b5a82cddea0a389f2d2cd7773195ca10424bd27dc71f5",
+      "image_alt": "Alpha Husky: Player ID tutorial shown in the game interface"
+    },
+    {
+      "id": "share-studio",
+      "title": "Share Studio",
+      "category": "Identity & Social",
+      "description": "Preview an available share card before exporting.",
+      "keywords": [
+        "share",
+        "studio"
+      ],
+      "route": [
+        "Hub",
+        "Profile",
+        "Share Studio"
+      ],
+      "aliases": [
+        "share studio",
+        "share alpha",
+        "share card",
+        "identity card",
+        "save image"
+      ],
+      "steps": [
+        "Open Profile, then tap Share Studio.",
+        "Choose the card you want to preview.",
+        "Tap Save Image to keep a copy."
+      ],
+      "url": "https://alphahusky.win/guides/share-studio",
+      "image_url": "https://alphahusky.win/guides/images/share-studio.webp",
+      "image_width": 864,
+      "image_height": 2209,
+      "frontend_version": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Profile → Share Studio. Choose a card and tap Save Image to keep a copy.",
+      "image_sha256": "85a262abb9a821fa138ee32e19646b3e484f2c9c846dcd5b645dde078a57afd4",
+      "image_alt": "Alpha Husky: Share Studio tutorial shown in the game interface"
+    },
+    {
+      "id": "pack-and-comms",
+      "title": "Pack & Comms",
+      "category": "Identity & Social",
+      "description": "Find Pack communications and understand their visibility.",
+      "keywords": [
+        "pack",
+        "and",
+        "comms"
+      ],
+      "route": [
+        "Hub",
+        "Pack Comms",
+        "Open full Pack Chat"
+      ],
+      "aliases": [
+        "pack comms",
+        "pack chat",
+        "full pack chat",
+        "community chat"
+      ],
+      "steps": [
+        "Tap Pack Comms in the Hub.",
+        "Tap Open full Pack Chat to continue in Telegram."
+      ],
+      "url": "https://alphahusky.win/guides/pack-and-comms",
+      "image_url": "https://alphahusky.win/guides/images/pack-and-comms.webp",
+      "image_width": 864,
+      "image_height": 2195,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "Open Hub → Pack Comms. Tap Open full Pack Chat to continue in Telegram.",
+      "image_sha256": "a52ef3d7056634b7cbb301cb131c1bf4095cd21a5198d7de8528189e7cae8e35",
+      "image_alt": "Alpha Husky: Pack & Comms tutorial shown in the game interface"
+    },
+    {
+      "id": "account-protection",
+      "title": "Browser Guest Recovery",
+      "category": "Account & Settings",
+      "description": "Use your saved recovery code to return to an existing browser guest account. This does not cover Google sign-in.",
+      "keywords": [
+        "account",
+        "protection"
+      ],
+      "route": [
+        "Browser sign-in",
+        "I already have a recovery code",
+        "Recover existing account"
+      ],
+      "aliases": [
+        "guest recovery",
+        "browser guest recovery",
+        "recovery code",
+        "recover guest",
+        "forgot recovery",
+        "account recovery"
+      ],
+      "steps": [
+        "On the browser sign-in screen, tap I already have a recovery code.",
+        "Paste the code you saved when you made this guest account.",
+        "Tap Recover existing account. Keep your code private."
+      ],
+      "url": "https://alphahusky.win/guides/account-protection",
+      "image_url": "https://alphahusky.win/guides/images/account-protection.webp",
+      "image_width": 864,
+      "image_height": 2341,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "On browser sign-in, tap I already have a recovery code. Enter the code you saved and tap Recover existing account. Never share the code.",
+      "image_sha256": "569564782329b00c524e210af14c8dff3d7795f1e0cb3445386426e7801a35a9",
+      "image_alt": "Alpha Husky: Browser Guest Recovery tutorial shown in the game interface"
+    },
+    {
+      "id": "graphics-and-performance",
+      "title": "Graphics & Performance",
+      "category": "Account & Settings",
+      "description": "Adjust combat effects and sound in Relay Frontier.",
+      "keywords": [
+        "graphics",
+        "performance",
+        "lite",
+        "full",
+        "sound",
+        "relay",
+        "reduced motion"
+      ],
+      "route": [
+        "Relay Frontier",
+        "Start an expedition",
+        "FX: Lite / FX: Full"
+      ],
+      "aliases": [
+        "graphics",
+        "performance",
+        "fx lite",
+        "lite effects",
+        "full effects",
+        "reduce motion",
+        "fx quality"
+      ],
+      "steps": [
+        "Start a Relay Frontier expedition.",
+        "Use the top-right controls. Tap FX: Lite to try Full. This changes effects, not combat rules.",
+        "Tap it again to return to Lite. System Reduce Motion keeps effects in Lite."
+      ],
+      "url": "https://alphahusky.win/guides/graphics-and-performance",
+      "image_url": "https://alphahusky.win/guides/images/graphics-and-performance.webp",
+      "image_width": 864,
+      "image_height": 2341,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "In a Relay Frontier expedition, tap FX: Lite to switch to Full and tap it again to return to Lite. This changes effects, not combat rules.",
+      "image_sha256": "dcfc4dd7a94413bb41465d5feece962348a9824c6bb597cfd04411d8e805b3ba",
+      "image_alt": "Alpha Husky: Graphics & Performance tutorial shown in the game interface"
+    },
+    {
+      "id": "optional-wallet",
+      "title": "Optional Wallet Connection",
+      "category": "Account & Settings",
+      "description": "Find the optional wallet controls without making connection part of normal play.",
+      "keywords": [
+        "optional",
+        "wallet"
+      ],
+      "route": [
+        "Connect Wallet",
+        "Connect Solana Wallet",
+        "Open in Phantom (optional)"
+      ],
+      "aliases": [
+        "optional wallet",
+        "connect wallet",
+        "solana wallet",
+        "phantom wallet",
+        "wallet"
+      ],
+      "steps": [
+        "You can play without a wallet. To link one, tap Connect Wallet, then Connect Solana Wallet.",
+        "If prompted, open the app in Phantom or use a compatible wallet browser.",
+        "Never enter a seed phrase in Alpha Husky."
+      ],
+      "url": "https://alphahusky.win/guides/optional-wallet",
+      "image_url": "https://alphahusky.win/guides/images/optional-wallet.webp",
+      "image_width": 864,
+      "image_height": 2452,
+      "frontend_version": "fde1e5bc984b242bad96a86def2311186ce427c7",
+      "verified_on": "2026-12-21",
+      "answer": "You don’t need a wallet to play. To link one, tap Connect Wallet, then Connect Solana Wallet. Never enter your seed phrase in Alpha Husky.",
+      "image_sha256": "5da49376a5ec3bcd7840652e28777aa98d6b291b3a7ffbe9c0eeacaacd3064f5",
+      "image_alt": "Alpha Husky: Optional Wallet Connection tutorial shown in the game interface"
+    }
+  ]
+}

@@ -1,3 +1,32 @@
 /updates.json  /assets/updates.json  200
 /builders-note /partials/builders-note.html 200
 /bible /bible.html 200
+
+# Field Guides begin
+/guides  /guides/index.html  200
+/guides/first-steps  /guides/first-steps.html  200
+/guides/choose-your-faction  /guides/choose-your-faction.html  200
+/guides/command-hub  /guides/command-hub.html  200
+/guides/daily-activities  /guides/daily-activities.html  200
+/guides/first-rewards  /guides/first-rewards.html  200
+/guides/world-map  /guides/world-map.html  200
+/guides/tactical-ops  /guides/tactical-ops.html  200
+/guides/relay-frontier  /guides/relay-frontier.html  200
+/guides/pet-arena  /guides/pet-arena.html  200
+/guides/blood-moon-tower  /guides/blood-moon-tower.html  200
+/guides/inventory-and-equipment  /guides/inventory-and-equipment.html  200
+/guides/forge-and-upgrades  /guides/forge-and-upgrades.html  200
+/guides/companion-acquisition  /guides/companion-acquisition.html  200
+/guides/companion-management  /guides/companion-management.html  200
+/guides/quests-and-rewards  /guides/quests-and-rewards.html  200
+/guides/field-mailbox  /guides/field-mailbox.html  200
+/guides/special-rewards  /guides/special-rewards.html  200
+/guides/player-identity  /guides/player-identity.html  200
+/guides/skins-titles-frames  /guides/skins-titles-frames.html  200
+/guides/player-id  /guides/player-id.html  200
+/guides/share-studio  /guides/share-studio.html  200
+/guides/pack-and-comms  /guides/pack-and-comms.html  200
+/guides/account-protection  /guides/account-protection.html  200
+/guides/graphics-and-performance  /guides/graphics-and-performance.html  200
+/guides/optional-wallet  /guides/optional-wallet.html  200
+# Field Guides end
