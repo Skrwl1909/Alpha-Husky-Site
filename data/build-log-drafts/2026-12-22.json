@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "collected_at": "2026-12-23T15:46:29.974Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 499,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/499",
+      "merged_at": "2026-12-22T01:20:19Z",
+      "merge_sha": "42f77f8757a18eadcbb5c06d6b0775f2c42bf577",
+      "title": "Living War Room mobile closure and regional motion detail [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/Alpha-Husky-Site",
+      "pr_number": 74,
+      "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/74",
+      "merged_at": "2026-12-22T09:05:18Z",
+      "merge_sha": "37072f99ec713afd5f299bdb6d188b8c7a847ad5",
+      "title": "Add Evershipped live momentum badge [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 500,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/500",
+      "merged_at": "2026-12-22T10:42:24Z",
+      "merge_sha": "84a5f78aecbcbdea277cc9dc8a5fa696e587392a",
+      "title": "Faction Evolution V1: shared purpose, HQ infrastructure and Lunar Intel [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 501,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/501",
+      "merged_at": "2026-12-22T11:58:38Z",
+      "merge_sha": "41eef0233350ee7903cd82dc6453a46e39f5b734",
+      "title": "Personal Consequence Receipt V1 [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 502,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/502",
+      "merged_at": "2026-12-22T12:01:09Z",
+      "merge_sha": "81ff279a74b8cd47582977a7d2f633a12a2268a0",
+      "title": "Relay Intercept existing approach discoverability [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 503,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/503",
+      "merged_at": "2026-12-22T15:26:03Z",
+      "merge_sha": "23cfe45dde34b5e07094f59b8eb7ffd6bfa0b652",
+      "title": "Faction Legacy V1: verified receipt and chronicle (#503) [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 504,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/504",
+      "merged_at": "2026-12-22T17:11:57Z",
+      "merge_sha": "dce77ac1004e73198f3c70dda8a1ae0b729791e3",
+      "title": "Living Hero Command Home V1 — final static art [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 505,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/505",
+      "merged_at": "2026-12-22T18:59:02Z",
+      "merge_sha": "b4e78e81537777f1b6830d2607cc380e3f2e82c5",
+      "title": "Living Hero P0 — navigation and objective readiness [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 506,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/506",
+      "merged_at": "2026-12-22T21:55:33Z",
+      "merge_sha": "1404dcf20cb15ce082949e32ae6012a47a2ae606",
+      "title": "Living Hero Functional Parity V1 [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 507,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/507",
+      "merged_at": "2026-12-22T22:38:29Z",
+      "merge_sha": "a84d109ab2864a688809d984cb1184fdb31bf817",
+      "title": "Living Hero P0 — stable framing and Character scroll [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
