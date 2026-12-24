@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "collected_at": "2026-12-24T15:41:08.963Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 508,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/508",
+      "merged_at": "2026-12-23T09:06:48Z",
+      "merge_sha": "1973f026e2c6b54ee4e3ee75523d4705882c7759",
+      "title": "P0: Blood Moon route and map dock isolation [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 509,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/509",
+      "merged_at": "2026-12-23T09:36:27Z",
+      "merge_sha": "93ca6e4ad7a611ff2505ba26b0623ef1daa29aeb",
+      "title": "P0: Actionable objectives and reliable sync [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 510,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/510",
+      "merged_at": "2026-12-23T11:36:26Z",
+      "merge_sha": "5cf9060000d81dc831057d1ebd4d93a19e769cd1",
+      "title": "Player Impact Closure c1bc6ac [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 511,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/511",
+      "merged_at": "2026-12-23T16:34:02Z",
+      "merge_sha": "47dd55abb3b6a10fb181fc933167c2f9b75adea5",
+      "title": "Final Player Experience Consolidation [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
