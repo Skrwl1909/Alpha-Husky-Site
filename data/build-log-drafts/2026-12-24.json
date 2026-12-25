@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-24",
+  "collected_at": "2026-12-25T15:41:57.148Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 512,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/512",
+      "merged_at": "2026-12-24T01:17:06Z",
+      "merge_sha": "b0ab2cfde3e897ef0759fb2c4d593d58977a9cce",
+      "title": "Native World Interaction V1 — controlled flag-OFF integration [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 513,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/513",
+      "merged_at": "2026-12-24T01:22:53Z",
+      "merge_sha": "12de3a30b0cdb8e6e2f57982e8986e817636c6b9",
+      "title": "Native World Interaction V1 — activate four regional defaults [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 514,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/514",
+      "merged_at": "2026-12-24T01:47:59Z",
+      "merge_sha": "e5d44b37a24daee8d974256aec0ab64f557547b7",
+      "title": "Native readability and stable victory receipt [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 515,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/515",
+      "merged_at": "2026-12-24T02:31:20Z",
+      "merge_sha": "541a8ff7b7590d127850cb08b3a7986cab4f7e64",
+      "title": "Native architecture-only world interaction and final polish [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/Alpha-Husky-Site",
+      "pr_number": 77,
+      "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/77",
+      "merged_at": "2026-12-24T13:13:56Z",
+      "merge_sha": "3fffdf8583e851926c18ab7a15c7afdeaf61c8ff",
+      "title": "Account Continuity GO 1 — legal documents [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 516,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/516",
+      "merged_at": "2026-12-24T13:14:02Z",
+      "merge_sha": "ae347d071eceb583e839fcdc1c7b98a5dcbd0ed2",
+      "title": "Account Continuity GO 1 — frontend (backend remains OFF) [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 517,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/517",
+      "merged_at": "2026-12-24T23:14:26Z",
+      "merge_sha": "cb8a21e9685ec4d3bb63ee37e689690ea057c7fd",
+      "title": "World Map & Faction War Final Closure — 1fc680f [skip ci] [skip actions]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
