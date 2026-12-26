@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-25",
+  "collected_at": "2026-12-26T14:53:11.018Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 518,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/518",
+      "merged_at": "2026-12-25T00:22:33Z",
+      "merge_sha": "8d51a3c8a809dcc53b46061f8ad14d62d2386ad1",
+      "title": "Targeted Shattered Front + Living Hero closure — 2ff16d1 [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 519,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/519",
+      "merged_at": "2026-12-25T09:53:11Z",
+      "merge_sha": "086bb7dd94b676db85b722dd676801c1821656b3",
+      "title": "Runtime State Stabilization — exact RC dd7ff23 [skip ci] [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 520,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/520",
+      "merged_at": "2026-12-25T10:32:45Z",
+      "merge_sha": "afbd25301c84afcd7e60ef6c9a7150c382428e3b",
+      "title": "Account Management UX and Session Safety — RC 86f476f [skip ci] [skip actions]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
