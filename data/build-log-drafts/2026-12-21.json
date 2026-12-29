@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "collected_at": "2026-12-22T15:51:15.162Z",
+  "status": "implemented",
+  "review_state": "pending",
+  "evidence": [
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 487,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/487",
+      "merged_at": "2026-12-21T10:17:23Z",
+      "merge_sha": "0c382b70c603c0d0f874fa7b8842826428582cf7",
+      "title": "Player Experience V2: direct Profile actions [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/Alpha-Husky-Site",
+      "pr_number": 71,
+      "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/71",
+      "merged_at": "2026-12-21T10:38:57Z",
+      "merge_sha": "fe9d3ff88bd5d957409c299f2a6b5f0e822f63e1",
+      "title": "Add Alpha Husky Game Guides [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 488,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/488",
+      "merged_at": "2026-12-21T11:29:36Z",
+      "merge_sha": "5c1128150014922c86a73f1fb1645ea6afd3b043",
+      "title": "First Signal: carry confirmed equip into the first battle [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 489,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/489",
+      "merged_at": "2026-12-21T11:37:50Z",
+      "merge_sha": "44ce490db6347189edc1f9535ffb70155d9d1b0e",
+      "title": "Forge: show where to find missing Scrap [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 490,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/490",
+      "merged_at": "2026-12-21T12:22:02Z",
+      "merge_sha": "63d2cae71d0ee628491124958553c5b3f8557d48",
+      "title": "Tactical Ops: expose squad trade-offs before deployment [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 491,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/491",
+      "merged_at": "2026-12-21T12:36:24Z",
+      "merge_sha": "46bb446db060e2e0881cf23ba72de18ffdf749ca",
+      "title": "Forge: clarify where gear matters [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 492,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/492",
+      "merged_at": "2026-12-21T13:11:40Z",
+      "merge_sha": "c5f1ee1ef601df48975afc445a78dff2f498c8a4",
+      "title": "World Map: distinguish confirmed site control from PvE [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 493,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/493",
+      "merged_at": "2026-12-21T13:52:36Z",
+      "merge_sha": "9d9089fbd29cd0b2c042a21a134a2ab8204809f7",
+      "title": "World Map: show your confirmed Relay Recovery impact [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/Alpha-Husky-Site",
+      "pr_number": 72,
+      "url": "https://github.com/Skrwl1909/Alpha-Husky-Site/pull/72",
+      "merged_at": "2026-12-21T13:54:33Z",
+      "merge_sha": "818f409fdd6b758492f813469cb88f5527631a1b",
+      "title": "Update World Map Field Guide for Personal Impact [skip actions]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 494,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/494",
+      "merged_at": "2026-12-21T14:23:26Z",
+      "merge_sha": "39a9a4a21ee976cb7b1a5315614f752a1f0328ed",
+      "title": "Shattered Front: show verified faction theater in World Map [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 495,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/495",
+      "merged_at": "2026-12-21T16:44:21Z",
+      "merge_sha": "a6041c3b9e8e4617eda4f342a6a0db280e7b2562",
+      "title": "Stabilize Shattered Front during refresh [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 496,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/496",
+      "merged_at": "2026-12-21T22:31:14Z",
+      "merge_sha": "fbcd35211864e57666a72d4622b7ebc7dc92ea5c",
+      "title": "Living Frontier V3: native world and authenticated sector arrival [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 497,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/497",
+      "merged_at": "2026-12-21T23:19:25Z",
+      "merge_sha": "3c32a2df6a6d6ab1589fe35ea7b5a42bbb502453",
+      "title": "Restore the continuous overview and sharpen regional rotation [skip ci]"
+    },
+    {
+      "repository": "Skrwl1909/alpha-husky-webapp",
+      "pr_number": 498,
+      "url": "https://github.com/Skrwl1909/alpha-husky-webapp/pull/498",
+      "merged_at": "2026-12-21T23:48:25Z",
+      "merge_sha": "4c28ca503d86346f8bcdc65f7928f2ab58a9baef",
+      "title": "Living War Room V1: shared Intel and native briefings [skip ci]"
+    }
+  ],
+  "editorial": {
+    "title": null,
+    "summary": null
+  },
+  "note": "Merged code only. No runtime or device verification asserted. Review required before any public entry."
+}
